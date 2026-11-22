@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-21T10:33:55+00:00",
+  "generatedAt": "2026-11-22T10:35:42+00:00",
   "commit": "c0f2900e967e536d8d484490977ed7f870408511",
-  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/44893831430",
-  "result": "green-with-known-bugs",
+  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/45012301708",
+  "result": "red",
   "totals": {
-    "passed": 182,
-    "failed": 12,
+    "passed": 181,
+    "failed": 13,
     "skipped": 0
   },
   "perClass": {
@@ -95,8 +95,8 @@
       "skipped": 0
     },
     "ReviewsTest": {
-      "passed": 12,
-      "failed": 0,
+      "passed": 11,
+      "failed": 1,
       "skipped": 0
     },
     "ScrollTest": {
@@ -121,7 +121,7 @@
       "class": "CartTest",
       "method": "tcCart09c_quantityNonNumeric",
       "status": "failed",
-      "timeSec": 1.045,
+      "timeSec": 1.293,
       "message": "Expecting actual: 500 to be less than: 500",
       "known": true,
       "bug": "tests/reports/bugs/cart-2.md"
@@ -131,7 +131,7 @@
       "class": "CartTest",
       "method": "tcCart09b_quantityNegative",
       "status": "failed",
-      "timeSec": 6.236,
+      "timeSec": 6.14,
       "message": "Locator expected to have count: 0 Received: 1 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#cart_info_table tbody tr\").locator(\".cart_quantity\").filter(new Locator.FilterOptions().setHasText(Pattern.compile(\"-\"))) 9 \u00d7 locator resolved to 1 element - unexpected value \"1\"",
       "known": true,
       "bug": "tests/reports/bugs/cart-1.md"
@@ -141,7 +141,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07a_malformedIdAbc",
       "status": "failed",
-      "timeSec": 1.036,
+      "timeSec": 0.373,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /category_products/abc</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
@@ -151,7 +151,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07c_malformedIdMinusOne",
       "status": "failed",
-      "timeSec": 1.116,
+      "timeSec": 0.318,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /category_products/-1</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:1",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
@@ -161,8 +161,8 @@
       "class": "InvoiceTest",
       "method": "tcInvoice08_forgedAmount",
       "status": "failed",
-      "timeSec": 8.991,
-      "message": "Expecting actual: \"Hi Inv728836926614x7 Payer, Your total purchase amount is 999999. Thank you\" not to contain: \"purchase amount is 999999\"",
+      "timeSec": 5.777,
+      "message": "Expecting actual: \"Hi Inv607864622313x7 Payer, Your total purchase amount is 999999. Thank you\" not to contain: \"purchase amount is 999999\"",
       "known": true,
       "bug": "tests/reports/bugs/invoice-2.md"
     },
@@ -171,7 +171,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice07_noSession",
       "status": "failed",
-      "timeSec": 7.793,
+      "timeSec": 8.904,
       "message": "Expecting actual: \"Hi , Your total purchase amount is 500. Thank you\" not to contain: \"purchase amount is 500\"",
       "known": true,
       "bug": "tests/reports/bugs/invoice-1.md"
@@ -181,7 +181,7 @@
       "class": "LogoutTest",
       "method": "tcLogout08_logoutWhileLoggedOut",
       "status": "failed",
-      "timeSec": 1.066,
+      "timeSec": 1.041,
       "message": "Expecting actual: \"KeyError at /logout\" not to contain: \"KeyError\"",
       "known": true,
       "bug": "tests/reports/bugs/logout-1.md"
@@ -191,7 +191,7 @@
       "class": "OrderTest",
       "method": "tcOrder09_paymentEmptyCart",
       "status": "failed",
-      "timeSec": 10.444,
+      "timeSec": 9.635,
       "message": "Page URL expected not to match regex: .*/payment_done/\\d+$ Received: https://www.automationexercise.com/payment_done/0 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automationexercise.com",
       "known": true,
       "bug": "tests/reports/bugs/order-3.md"
@@ -201,7 +201,7 @@
       "class": "OrderTest",
       "method": "tcOrder07_pastExpiry",
       "status": "failed",
-      "timeSec": 15.896,
+      "timeSec": 10.877,
       "message": "Page URL expected to be: https://www.automationexercise.com/payment Received: https://www.automationexercise.com/payment_done/500 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automatione",
       "known": true,
       "bug": "tests/reports/bugs/order-2.md"
@@ -211,7 +211,7 @@
       "class": "OrderTest",
       "method": "tcOrder06_nonNumericCard",
       "status": "failed",
-      "timeSec": 12.369,
+      "timeSec": 11.014,
       "message": "Page URL expected to be: https://www.automationexercise.com/payment Received: https://www.automationexercise.com/payment_done/500 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automatione",
       "known": true,
       "bug": "tests/reports/bugs/order-1.md"
@@ -221,21 +221,33 @@
       "class": "ProductsTest",
       "method": "tcProducts10_nonNumericId",
       "status": "failed",
-      "timeSec": 0.555,
+      "timeSec": 0.426,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /product_details/abc</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:10",
       "known": true,
       "bug": "tests/reports/bugs/products-1.md"
+    },
+    {
+      "id": "TC-REVIEWS-06",
+      "class": "ReviewsTest",
+      "method": "tcReviews06_notDisplayedAfterReload",
+      "status": "failed",
+      "timeSec": 30.432,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-14910704785817241495/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-14910704785817241495/package/lib/server/frames.",
+      "known": false,
+      "bug": ""
     },
     {
       "id": "TC-SEARCH-07",
       "class": "SearchTest",
       "method": "tcSearch07_ampersand",
       "status": "failed",
-      "timeSec": 13.084,
+      "timeSec": 7.861,
       "message": "Page URL expected to match regex: ^.*/products\\?search=%26$ Received: https://www.automationexercise.com/products?search=& Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automationexercise",
       "known": true,
       "bug": "tests/reports/bugs/search-1.md"
     }
   ],
-  "newFailures": []
+  "newFailures": [
+    "TC-REVIEWS-06"
+  ]
 }
