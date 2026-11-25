@@ -141,33 +141,35 @@ Playwright Host validation warning:
 ║                                                                                                      ║
 ║ <3 Playwright Team                                                                                   ║
 ╚══════════════════════════════════════════════════════════════════════════════════════════════════════╝
-    at validateDependenciesLinux (/tmp/playwright-java-7027669168194805065/package/lib/server/registry/dependencies.js:216:9)
+    at validateDependenciesLinux (/tmp/playwright-java-18151262070458016930/package/lib/server/registry/dependencies.js:216:9)
     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at async Registry._validateHostRequirements (/tmp/playwright-java-7027669168194805065/package/lib/server/registry/index.js:753:43)
-    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-7027669168194805065/package/lib/server/registry/index.js:851:7)
-    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-7027669168194805065/package/lib/server/registry/index.js:840:43)
-    at async t.<anonymous> (/tmp/playwright-java-7027669168194805065/package/lib/cli/program.js:137:7)
-[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 120.1 s <<< FAILURE! -- in com.ae.specs.ui.RegisterTest
-[ERROR] com.ae.specs.ui.RegisterTest.tcRegister12_uiSignupDetailsStored -- Time elapsed: 11.12 s <<< FAILURE!
+    at async Registry._validateHostRequirements (/tmp/playwright-java-18151262070458016930/package/lib/server/registry/index.js:753:43)
+    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-18151262070458016930/package/lib/server/registry/index.js:851:7)
+    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-18151262070458016930/package/lib/server/registry/index.js:840:43)
+    at async t.<anonymous> (/tmp/playwright-java-18151262070458016930/package/lib/cli/program.js:137:7)
+[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 148.6 s <<< FAILURE! -- in com.ae.specs.ui.RegisterTest
+[ERROR] com.ae.specs.ui.RegisterTest.tcRegister10_cartKeptAfterRegistering -- Time elapsed: 11.17 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Account Created!"))
+  - waiting for getByText("Enter Account Information")
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
 	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.specs.ui.RegisterTest.signUpToAccountCreated(RegisterTest.java:79)
-	at com.ae.specs.ui.RegisterTest.tcRegister12_uiSignupDetailsStored(RegisterTest.java:307)
+	at com.ae.specs.ui.RegisterTest.reachSignupForm(RegisterTest.java:71)
+	at com.ae.specs.ui.RegisterTest.signUpToAccountCreated(RegisterTest.java:76)
+	at com.ae.specs.ui.RegisterTest.signUpAndContinue(RegisterTest.java:83)
+	at com.ae.specs.ui.RegisterTest.tcRegister10_cartKeptAfterRegistering(RegisterTest.java:279)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.BrandsTest
-[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 57.30 s <<< FAILURE! -- in com.ae.specs.ui.BrandsTest
-[ERROR] com.ae.specs.ui.BrandsTest.tcBrands05_sidebarCountMatchesListedAndApiCount -- Time elapsed: 6.307 s <<< FAILURE!
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 65.47 s <<< FAILURE! -- in com.ae.specs.ui.BrandsTest
+[ERROR] com.ae.specs.ui.BrandsTest.tcBrands05_sidebarCountMatchesListedAndApiCount -- Time elapsed: 6.897 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
 Call log:
@@ -184,10 +186,10 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.LoginTest
-[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 86.97 s <<< FAILURE! -- in com.ae.specs.ui.LoginTest
-[ERROR] com.ae.specs.ui.LoginTest.tcLogin06_sessionPersists -- Time elapsed: 15.93 s <<< FAILURE!
+[ERROR] Tests run: 12, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 94.90 s <<< FAILURE! -- in com.ae.specs.ui.LoginTest
+[ERROR] com.ae.specs.ui.LoginTest.tcLogin11_loggedInOpensLogin -- Time elapsed: 12.47 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
-Locator expected to contain text: Logged in as AE Tester 1795525351920-17
+Locator expected to contain text: Logged in as AE Tester 1795607567066-19
 Received: <element(s) not found>
 
 Call log:
@@ -198,36 +200,76 @@ Call log:
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
 	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:853)
-	at com.ae.specs.ui.LoginTest.assertLoggedIn(LoginTest.java:50)
-	at com.ae.specs.ui.LoginTest.tcLogin06_sessionPersists(LoginTest.java:155)
+	at com.ae.specs.ui.LoginTest.tcLogin11_loggedInOpensLogin(LoginTest.java:220)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
+[ERROR] com.ae.specs.ui.LoginTest.tcLogin09_deletedAccount -- Time elapsed: 3.739 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
+	at com.ae.fixtures.AccountApi.delete(AccountApi.java:30)
+	at com.ae.specs.ui.LoginTest.tcLogin09_deletedAccount(LoginTest.java:190)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 7 more
+
 [INFO] Running com.ae.specs.ui.CheckoutTest
-[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 99.52 s <<< FAILURE! -- in com.ae.specs.ui.CheckoutTest
-[ERROR] com.ae.specs.ui.CheckoutTest.tcCheckout03_continueOnCart -- Time elapsed: 8.921 s <<< FAILURE!
+[ERROR] Tests run: 10, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 110.6 s <<< FAILURE! -- in com.ae.specs.ui.CheckoutTest
+[ERROR] com.ae.specs.ui.CheckoutTest.tcCheckout08_emptyCartLoggedIn -- Time elapsed: 8.612 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
 	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.specs.ui.CheckoutTest.addFirstProductAndOpenCart(CheckoutTest.java:76)
-	at com.ae.specs.ui.CheckoutTest.tcCheckout03_continueOnCart(CheckoutTest.java:147)
+	at com.ae.specs.ui.CheckoutTest.loginByUi(CheckoutTest.java:62)
+	at com.ae.specs.ui.CheckoutTest.tcCheckout08_emptyCartLoggedIn(CheckoutTest.java:263)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.CheckoutTest.tcCheckout10_reloadAndBack -- Time elapsed: 8.979 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to contain text: Logged in as AE Tester 1795607698428-32
+Received: <element(s) not found>
+
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:853)
+	at com.ae.specs.ui.CheckoutTest.loginByUi(CheckoutTest.java:64)
+	at com.ae.specs.ui.CheckoutTest.loggedInUserOnCheckout(CheckoutTest.java:83)
+	at com.ae.specs.ui.CheckoutTest.tcCheckout10_reloadAndBack(CheckoutTest.java:300)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.ScrollTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.80 s -- in com.ae.specs.ui.ScrollTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.39 s -- in com.ae.specs.ui.ScrollTest
 [INFO] Running com.ae.specs.ui.LogoutTest
-[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 95.68 s <<< FAILURE! -- in com.ae.specs.ui.LogoutTest
-[ERROR] com.ae.specs.ui.LogoutTest.tcLogout08_logoutWhileLoggedOut -- Time elapsed: 1.136 s <<< FAILURE!
+[ERROR] Tests run: 8, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 95.01 s <<< FAILURE! -- in com.ae.specs.ui.LogoutTest
+[ERROR] com.ae.specs.ui.LogoutTest.tcLogout08_logoutWhileLoggedOut -- Time elapsed: 1.993 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -240,9 +282,55 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
+[ERROR] com.ae.specs.ui.LogoutTest.tcLogout06_loginAgain -- Time elapsed: 11.59 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to contain text: Logged in as AE Tester 1795607845170-39
+Received: <element(s) not found>
+
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:853)
+	at com.ae.specs.ui.LogoutTest.loggedInUser(LogoutTest.java:43)
+	at com.ae.specs.ui.LogoutTest.tcLogout06_loginAgain(LogoutTest.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.LogoutTest.tcLogout02_headerLoggedOut -- Time elapsed: 11.18 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.LogoutTest.loggedInUser(LogoutTest.java:41)
+	at com.ae.specs.ui.LogoutTest.tcLogout02_headerLoggedOut(LogoutTest.java:68)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
 [INFO] Running com.ae.specs.ui.ProductsTest
-[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 49.13 s <<< FAILURE! -- in com.ae.specs.ui.ProductsTest
-[ERROR] com.ae.specs.ui.ProductsTest.tcProducts10_nonNumericId -- Time elapsed: 0.677 s <<< FAILURE!
+[ERROR] Tests run: 11, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 63.64 s <<< FAILURE! -- in com.ae.specs.ui.ProductsTest
+[ERROR] com.ae.specs.ui.ProductsTest.tcProducts08_everyIdOpens -- Time elapsed: 26.95 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[status for id 41] 
+expected: 200
+ but was: 503
+	at com.ae.specs.ui.ProductsTest.tcProducts08_everyIdOpens(ProductsTest.java:175)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.ProductsTest.tcProducts10_nonNumericId -- Time elapsed: 1.477 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -554,8 +642,8 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.OrderTest
-[ERROR] Tests run: 10, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 162.4 s <<< FAILURE! -- in com.ae.specs.ui.OrderTest
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder09_paymentEmptyCart -- Time elapsed: 14.42 s <<< FAILURE!
+[ERROR] Tests run: 10, Failures: 5, Errors: 2, Skipped: 0, Time elapsed: 209.2 s <<< FAILURE! -- in com.ae.specs.ui.OrderTest
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder09_paymentEmptyCart -- Time elapsed: 14.55 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected not to match regex: .*/payment_done/\d+$
 Received: https://www.automationexercise.com/payment_done/0
@@ -575,7 +663,73 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder07_pastExpiry -- Time elapsed: 18.30 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder04_continueAfterOrder -- Time elapsed: 39.37 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:175)
+	at com.microsoft.playwright.Locator.click(Locator.java:2493)
+	at com.ae.pages.components.ProductCard.lambda$addToCart$1(ProductCard.java:53)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:128)
+	at com.microsoft.playwright.impl.PageImpl.waitForEventWithTimeout(PageImpl.java:535)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponseImpl(PageImpl.java:1584)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForResponse$94(PageImpl.java:1576)
+	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
+	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1570)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1566)
+	at com.microsoft.playwright.Page.waitForResponse(Page.java:8224)
+	at com.ae.pages.components.ProductCard.addToCart(ProductCard.java:53)
+	at com.ae.specs.ui.OrderTest.addProductAndOpenCart(OrderTest.java:89)
+	at com.ae.specs.ui.OrderTest.loggedInUserOnPayment(OrderTest.java:111)
+	at com.ae.specs.ui.OrderTest.tcOrder04_continueAfterOrder(OrderTest.java:236)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 31 more
+
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder07_pastExpiry -- Time elapsed: 29.95 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to be: https://www.automationexercise.com/payment
 Received: https://www.automationexercise.com/payment_done/500
@@ -595,23 +749,90 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder02_loginOrderDelete -- Time elapsed: 25.10 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder03_registerDuringCheckout -- Time elapsed: 36.48 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:175)
+	at com.microsoft.playwright.Locator.click(Locator.java:2493)
+	at com.ae.pages.components.ProductCard.lambda$addToCart$1(ProductCard.java:53)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:128)
+	at com.microsoft.playwright.impl.PageImpl.waitForEventWithTimeout(PageImpl.java:535)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponseImpl(PageImpl.java:1584)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForResponse$94(PageImpl.java:1576)
+	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
+	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1570)
+	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1566)
+	at com.microsoft.playwright.Page.waitForResponse(Page.java:8224)
+	at com.ae.pages.components.ProductCard.addToCart(ProductCard.java:53)
+	at com.ae.specs.ui.OrderTest.addProductAndOpenCart(OrderTest.java:89)
+	at com.ae.specs.ui.OrderTest.tcOrder03_registerDuringCheckout(OrderTest.java:211)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 30 more
+
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder10_reloadAndBack -- Time elapsed: 9.533 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Signup / Login"))
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
 	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.specs.ui.OrderTest.tcOrder02_loginOrderDelete(OrderTest.java:200)
+	at com.ae.specs.ui.OrderTest.loginByUi(OrderTest.java:81)
+	at com.ae.specs.ui.OrderTest.loggedInUserOnPayment(OrderTest.java:110)
+	at com.ae.specs.ui.OrderTest.tcOrder10_reloadAndBack(OrderTest.java:325)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder06_nonNumericCard -- Time elapsed: 22.70 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder06_nonNumericCard -- Time elapsed: 27.30 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to be: https://www.automationexercise.com/payment
 Received: https://www.automationexercise.com/payment_done/500
@@ -631,11 +852,27 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder01_registerThenOrder -- Time elapsed: 6.581 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("recommended items"))
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.OrderTest.tcOrder01_registerThenOrder(OrderTest.java:165)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
 [INFO] Running com.ae.specs.ui.ContactUsTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.33 s -- in com.ae.specs.ui.ContactUsTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.93 s -- in com.ae.specs.ui.ContactUsTest
 [INFO] Running com.ae.specs.ui.CartTest
-[ERROR] Tests run: 15, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 134.9 s <<< FAILURE! -- in com.ae.specs.ui.CartTest
-[ERROR] com.ae.specs.ui.CartTest.tcCart09c_quantityNonNumeric -- Time elapsed: 2.548 s <<< FAILURE!
+[ERROR] Tests run: 15, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 116.0 s <<< FAILURE! -- in com.ae.specs.ui.CartTest
+[ERROR] com.ae.specs.ui.CartTest.tcCart09c_quantityNonNumeric -- Time elapsed: 4.193 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -647,60 +884,59 @@ to be less than:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.CartTest.tcCart02_viewCartFromModal -- Time elapsed: 18.54 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.CartTest.tcCart06_removeProducts -- Time elapsed: 5.501 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 15000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Added!"))
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.ae.specs.ui.CartTest.addFromGrid(CartTest.java:65)
-	at com.ae.specs.ui.CartTest.tcCart02_viewCartFromModal(CartTest.java:111)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-[ERROR] com.ae.specs.ui.CartTest.tcCart09b_quantityNegative -- Time elapsed: 8.462 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to have count: 0
-Received: 1
-
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table tbody tr").locator(".cart_quantity").filter(new Locator.FilterOptions().setHasText(Pattern.compile("-")))
-    9 × locator resolved to 1 element
-      - unexpected value "1"
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.hasCount(LocatorAssertionsImpl.java:186)
-	at com.microsoft.playwright.assertions.LocatorAssertions.hasCount(LocatorAssertions.java:1510)
-	at com.ae.specs.ui.CartTest.tcCart09b_quantityNegative(CartTest.java:262)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-[ERROR] com.ae.specs.ui.CartTest.tcCart03_continueShopping -- Time elapsed: 20.35 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 15000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Added!"))
+  - waiting for locator(".features_items .product-image-wrapper").first().locator(".productinfo").locator("p")
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
 	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
 	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.ae.specs.ui.CartTest.addFromGrid(CartTest.java:65)
-	at com.ae.specs.ui.CartTest.tcCart03_continueShopping(CartTest.java:123)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.CartTest.openProductsAndListNames(CartTest.java:57)
+	at com.ae.specs.ui.CartTest.tcCart06_removeProducts(CartTest.java:173)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.CartTest.tcCart01_addTwoProducts -- Time elapsed: 11.51 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.CartTest.tcCart01_addTwoProducts(CartTest.java:95)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.CartTest.tcCart09b_quantityNegative -- Time elapsed: 5.471 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for locator(".product-information").getByRole(AriaRole.HEADING)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.CartTest.openProductOne(CartTest.java:231)
+	at com.ae.specs.ui.CartTest.tcCart09b_quantityNegative(CartTest.java:255)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.InvoiceTest
-[ERROR] Tests run: 8, Failures: 3, Errors: 3, Skipped: 0, Time elapsed: 192.1 s <<< FAILURE! -- in com.ae.specs.ui.InvoiceTest
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice05_directFetchSameSession -- Time elapsed: 1.974 s <<< ERROR!
+[ERROR] Tests run: 8, Failures: 2, Errors: 1, Skipped: 0, Time elapsed: 164.3 s <<< FAILURE! -- in com.ae.specs.ui.InvoiceTest
+[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice02_contentHasNameAndTotal -- Time elapsed: 2.217 s <<< ERROR!
 com.google.gson.JsonSyntaxException: 
 com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
@@ -710,7 +946,7 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.ae.fixtures.AccountApi.create(AccountApi.java:21)
 	at com.ae.fixtures.OrderFlow.createAccount(OrderFlow.java:34)
 	at com.ae.specs.ui.InvoiceTest.newInvoiceUser(InvoiceTest.java:50)
-	at com.ae.specs.ui.InvoiceTest.tcInvoice05_directFetchSameSession(InvoiceTest.java:147)
+	at com.ae.specs.ui.InvoiceTest.tcInvoice02_contentHasNameAndTotal(InvoiceTest.java:101)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
@@ -723,87 +959,11 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
 	... 9 more
 
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice04_continueAfterDownload -- Time elapsed: 46.20 s <<< ERROR!
-com.microsoft.playwright.TimeoutError: Timeout 30000ms exceeded
-	at com.microsoft.playwright.impl.WaitableTimeout.get(WaitableTimeout.java:41)
-	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:44)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.PageImpl.waitForEventWithTimeout(PageImpl.java:535)
-	at com.microsoft.playwright.impl.PageImpl.waitForResponseImpl(PageImpl.java:1584)
-	at com.microsoft.playwright.impl.PageImpl.lambda$waitForResponse$94(PageImpl.java:1576)
-	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
-	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
-	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1570)
-	at com.microsoft.playwright.impl.PageImpl.waitForResponse(PageImpl.java:1566)
-	at com.microsoft.playwright.Page.waitForResponse(Page.java:8224)
-	at com.ae.fixtures.OrderFlow.placeOrder(OrderFlow.java:67)
-	at com.ae.specs.ui.InvoiceTest.orderAs(InvoiceTest.java:70)
-	at com.ae.specs.ui.InvoiceTest.tcInvoice04_continueAfterDownload(InvoiceTest.java:133)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice01_downloadIsTxt -- Time elapsed: 45.91 s <<< ERROR!
-com.microsoft.playwright.TimeoutError: 
-Error {
-  message='Timeout 30000ms exceeded.
-  name='TimeoutError
-  stack='TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (/tmp/playwright-java-7027669168194805065/package/lib/server/progress.js:75:26)
-    at Frame.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/frames.js:1072:23)
-    at FrameDispatcher.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/frameDispatcher.js:170:30)
-    at FrameDispatcher._handleCommand (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:94:40)
-    at DispatcherConnection.dispatch (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:361:39)
-}
-Call log:
--   - waiting for locator("textarea[name='message']")
-
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.fillImpl(FrameImpl.java:335)
-	at com.microsoft.playwright.impl.FrameImpl.lambda$fill$14(FrameImpl.java:325)
-	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
-	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:325)
-	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:250)
-	at com.microsoft.playwright.Locator.fill(Locator.java:3075)
-	at com.ae.pages.CheckoutPage.fillComment(CheckoutPage.java:128)
-	at com.ae.fixtures.OrderFlow.placeOrder(OrderFlow.java:59)
-	at com.ae.specs.ui.InvoiceTest.orderAs(InvoiceTest.java:70)
-	at com.ae.specs.ui.InvoiceTest.tcInvoice01_downloadIsTxt(InvoiceTest.java:88)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-Caused by: com.microsoft.playwright.TimeoutError: Error {
-  message='Timeout 30000ms exceeded.
-  name='TimeoutError
-  stack='TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (/tmp/playwright-java-7027669168194805065/package/lib/server/progress.js:75:26)
-    at Frame.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/frames.js:1072:23)
-    at FrameDispatcher.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/frameDispatcher.js:170:30)
-    at FrameDispatcher._handleCommand (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:94:40)
-    at DispatcherConnection.dispatch (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:361:39)
-}
-Call log:
--   - waiting for locator("textarea[name='message']")
-
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 18 more
-
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice08_forgedAmount -- Time elapsed: 8.289 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice08_forgedAmount -- Time elapsed: 11.08 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
-  "Hi Inv1113855524158x7 Payer, Your total purchase amount is 999999. Thank you"
+  "Hi Inv1152116160950x7 Payer, Your total purchase amount is 999999. Thank you"
 not to contain:
   "purchase amount is 999999"
 
@@ -812,45 +972,60 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession -- Time elapsed: 8.106 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.fixtures.OrderFlow.placeOrder(OrderFlow.java:44)
-	at com.ae.specs.ui.InvoiceTest.orderAs(InvoiceTest.java:70)
-	at com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession(InvoiceTest.java:188)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession -- Time elapsed: 18.39 s <<< FAILURE!
+java.lang.AssertionError: 
 
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice03_twiceIdentical -- Time elapsed: 17.40 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.fixtures.OrderFlow.placeOrder(OrderFlow.java:54)
-	at com.ae.specs.ui.InvoiceTest.orderAs(InvoiceTest.java:70)
-	at com.ae.specs.ui.InvoiceTest.tcInvoice03_twiceIdentical(InvoiceTest.java:115)
+Expecting actual:
+  "Hi , Your total purchase amount is 500. Thank you"
+not to contain:
+  "purchase amount is 500"
+
+	at com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession(InvoiceTest.java:199)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.CategoriesTest
-[ERROR] Tests run: 10, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 43.04 s <<< FAILURE! -- in com.ae.specs.ui.CategoriesTest
-[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07a_malformedIdAbc -- Time elapsed: 0.969 s <<< FAILURE!
+[ERROR] Tests run: 10, Failures: 3, Errors: 1, Skipped: 0, Time elapsed: 36.80 s <<< FAILURE! -- in com.ae.specs.ui.CategoriesTest
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories08_everySubcategoryLinkResolves -- Time elapsed: 0.280 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
+	at com.ae.fixtures.CatalogApi.listOf(CatalogApi.java:35)
+	at com.ae.specs.ui.CategoriesTest.apiProducts(CategoriesTest.java:51)
+	at com.ae.specs.ui.CategoriesTest.tcCategories08_everySubcategoryLinkResolves(CategoriesTest.java:229)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 8 more
+
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories04_categorySidebarOnProducts -- Time elapsed: 5.486 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Category").setExact(true))
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.CategoriesTest.tcCategories04_categorySidebarOnProducts(CategoriesTest.java:146)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07a_malformedIdAbc -- Time elapsed: 1.064 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -1163,7 +1338,7 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07c_malformedIdMinusOne -- Time elapsed: 1.099 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07c_malformedIdMinusOne -- Time elapsed: 1.214 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -1477,30 +1652,117 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.SubscriptionTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.90 s -- in com.ae.specs.ui.SubscriptionTest
-[INFO] Running com.ae.specs.ui.ReviewsTest
-[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 63.03 s <<< FAILURE! -- in com.ae.specs.ui.ReviewsTest
-[ERROR] com.ae.specs.ui.ReviewsTest.tcReviews07_loggedIn -- Time elapsed: 10.48 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to contain text: Logged in as AE Tester 1795526315832-61
-Received: <element(s) not found>
-
+[ERROR] Tests run: 6, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 79.87 s <<< FAILURE! -- in com.ae.specs.ui.SubscriptionTest
+[ERROR] com.ae.specs.ui.SubscriptionTest.tcSubscription06_placementAndInput -- Time elapsed: 30.50 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
 Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
-	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:853)
-	at com.ae.specs.ui.ReviewsTest.tcReviews07_loggedIn(ReviewsTest.java:231)
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1060)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1050)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$waitForSelector$46(FrameImpl.java:1046)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelector(FrameImpl.java:1046)
+	at com.microsoft.playwright.impl.LocatorImpl.elementHandle(LocatorImpl.java:217)
+	at com.microsoft.playwright.impl.LocatorImpl.withElement(LocatorImpl.java:84)
+	at com.microsoft.playwright.impl.LocatorImpl.scrollIntoViewIfNeeded(LocatorImpl.java:491)
+	at com.microsoft.playwright.Locator.scrollIntoViewIfNeeded(Locator.java:4402)
+	at com.ae.pages.components.Footer.scrollIntoView(Footer.java:20)
+	at com.ae.pages.components.Footer.subscribe(Footer.java:45)
+	at com.ae.specs.ui.SubscriptionTest.tcSubscription06_placementAndInput(SubscriptionTest.java:97)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
 
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 18 more
+
+[ERROR] com.ae.specs.ui.SubscriptionTest.tcSubscription04_invalidEmail -- Time elapsed: 30.53 s <<< ERROR!
+com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1060)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1050)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$waitForSelector$46(FrameImpl.java:1046)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelector(FrameImpl.java:1046)
+	at com.microsoft.playwright.impl.LocatorImpl.elementHandle(LocatorImpl.java:217)
+	at com.microsoft.playwright.impl.LocatorImpl.withElement(LocatorImpl.java:84)
+	at com.microsoft.playwright.impl.LocatorImpl.scrollIntoViewIfNeeded(LocatorImpl.java:491)
+	at com.microsoft.playwright.Locator.scrollIntoViewIfNeeded(Locator.java:4402)
+	at com.ae.pages.components.Footer.scrollIntoView(Footer.java:20)
+	at com.ae.specs.ui.SubscriptionTest.tcSubscription04_invalidEmail(SubscriptionTest.java:69)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 17 more
+
+[INFO] Running com.ae.specs.ui.ReviewsTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 118.4 s -- in com.ae.specs.ui.ReviewsTest
 [INFO] Running com.ae.specs.ui.SearchTest
-[ERROR] Tests run: 11, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 115.5 s <<< FAILURE! -- in com.ae.specs.ui.SearchTest
-[ERROR] com.ae.specs.ui.SearchTest.tcSearch07_ampersand -- Time elapsed: 14.21 s <<< FAILURE!
+[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 134.4 s <<< FAILURE! -- in com.ae.specs.ui.SearchTest
+[ERROR] com.ae.specs.ui.SearchTest.tcSearch07_ampersand -- Time elapsed: 17.53 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to match regex: ^.*/products\?search=%26$
 Received: https://www.automationexercise.com/products?search=&
@@ -1520,26 +1782,31 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.SearchTest.tcSearch03_caseInsensitive -- Time elapsed: 15.85 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Searched Products"))
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.specs.ui.SearchTest.searchAndWait(SearchTest.java:49)
-	at com.ae.specs.ui.SearchTest.tcSearch03_caseInsensitive(SearchTest.java:126)
+[INFO] Running com.ae.specs.api.AccountApiTest
+[ERROR] Tests run: 12, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 47.61 s <<< FAILURE! -- in com.ae.specs.api.AccountApiTest
+[ERROR] com.ae.specs.api.AccountApiTest.tcApiAccount05_deleteWithCorrectCredentials -- Time elapsed: 1.889 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
+	at com.ae.fixtures.AccountApi.create(AccountApi.java:21)
+	at com.ae.specs.api.AccountApiTest.registeredUser(AccountApiTest.java:48)
+	at com.ae.specs.api.AccountApiTest.tcApiAccount05_deleteWithCorrectCredentials(AccountApiTest.java:186)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 8 more
 
-[INFO] Running com.ae.specs.api.AccountApiTest
-[ERROR] Tests run: 12, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 55.98 s <<< FAILURE! -- in com.ae.specs.api.AccountApiTest
-[ERROR] com.ae.specs.api.AccountApiTest.tcApiAccount06_duplicateCreateRejected -- Time elapsed: 4.118 s <<< ERROR!
+[ERROR] com.ae.specs.api.AccountApiTest.tcApiAccount01_createAccountWithAllFields -- Time elapsed: 2.188 s <<< ERROR!
 com.google.gson.JsonSyntaxException: 
 com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
@@ -1560,23 +1827,91 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
 	... 7 more
 
-[INFO] Running com.ae.specs.api.AuthApiTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.25 s -- in com.ae.specs.api.AuthApiTest
-[INFO] Running com.ae.specs.api.BrandsApiTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.310 s -- in com.ae.specs.api.BrandsApiTest
-[INFO] Running com.ae.specs.api.SearchApiTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.09 s -- in com.ae.specs.api.SearchApiTest
-[INFO] Running com.ae.specs.api.ProductsApiTest
-[ERROR] Tests run: 6, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 4.698 s <<< FAILURE! -- in com.ae.specs.api.ProductsApiTest
-[ERROR] com.ae.specs.api.ProductsApiTest.tcApiProducts04_postRejected -- Time elapsed: 0.133 s <<< ERROR!
+[ERROR] com.ae.specs.api.AccountApiTest.tcApiAccount03_updateChangesNameCityAddress -- Time elapsed: 3.197 s <<< ERROR!
 com.google.gson.JsonSyntaxException: 
 com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
 	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
-	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
-	at com.ae.fixtures.CatalogApi.assertBody(CatalogApi.java:27)
-	at com.ae.specs.api.ProductsApiTest.tcApiProducts04_postRejected(ProductsApiTest.java:74)
+	at com.ae.specs.api.AccountApiTest.json(AccountApiTest.java:85)
+	at com.ae.specs.api.AccountApiTest.userOf(AccountApiTest.java:96)
+	at com.ae.specs.api.AccountApiTest.tcApiAccount03_updateChangesNameCityAddress(AccountApiTest.java:157)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	Suppressed: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+		at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+		at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+		at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
+		at com.ae.fixtures.AccountApi.delete(AccountApi.java:30)
+		at com.ae.specs.api.AccountApiTest.cleanup(AccountApiTest.java:36)
+		... 3 more
+	Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+		at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+		at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+		at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+		at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+		at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+		... 7 more
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 7 more
+
+[ERROR] com.ae.specs.api.AccountApiTest.tcApiAccount04_lifecycle -- Time elapsed: 0.724 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.specs.api.AccountApiTest.json(AccountApiTest.java:85)
+	at com.ae.specs.api.AccountApiTest.assertBody(AccountApiTest.java:89)
+	at com.ae.specs.api.AccountApiTest.tcApiAccount04_lifecycle(AccountApiTest.java:166)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	Suppressed: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+		at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+		at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+		at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
+		at com.ae.fixtures.AccountApi.delete(AccountApi.java:30)
+		at com.ae.specs.api.AccountApiTest.cleanup(AccountApiTest.java:36)
+		... 3 more
+	Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+		at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+		at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+		at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+		at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+		at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+		... 7 more
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 7 more
+
+[INFO] Running com.ae.specs.api.AuthApiTest
+[ERROR] Tests run: 11, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 26.85 s <<< FAILURE! -- in com.ae.specs.api.AuthApiTest
+[ERROR] com.ae.specs.api.AuthApiTest.tcApiAuth01_validCredentialsReturnUserExists -- Time elapsed: 4.197 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
+	at com.ae.fixtures.AccountApi.delete(AccountApi.java:30)
+	at com.ae.specs.api.AuthApiTest.cleanup(AuthApiTest.java:34)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
@@ -1589,7 +1924,51 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
 	... 7 more
 
-[ERROR] com.ae.specs.api.ProductsApiTest.tcApiProducts03_catalogueHas34UniqueProducts -- Time elapsed: 0.100 s <<< ERROR!
+[INFO] Running com.ae.specs.api.BrandsApiTest
+[ERROR] Tests run: 6, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 10.12 s <<< FAILURE! -- in com.ae.specs.api.BrandsApiTest
+[ERROR] com.ae.specs.api.BrandsApiTest.tcApiBrands01_getReturnsBrandsArray -- Time elapsed: 0.111 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
+	at com.ae.specs.api.BrandsApiTest.tcApiBrands01_getReturnsBrandsArray(BrandsApiTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 6 more
+
+[INFO] Running com.ae.specs.api.SearchApiTest
+[ERROR] Tests run: 7, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 15.12 s <<< FAILURE! -- in com.ae.specs.api.SearchApiTest
+[ERROR] com.ae.specs.api.SearchApiTest.tcApiSearch05_emptySearchTerm -- Time elapsed: 0.407 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
+	at com.ae.specs.api.SearchApiTest.tcApiSearch05_emptySearchTerm(SearchApiTest.java:121)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 6 more
+
+[ERROR] com.ae.specs.api.SearchApiTest.tcApiSearch03_resultsEqualCatalogueEntries -- Time elapsed: 1.405 s <<< ERROR!
 com.google.gson.JsonSyntaxException: 
 com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
@@ -1597,8 +1976,8 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
 	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
 	at com.ae.fixtures.CatalogApi.listOf(CatalogApi.java:35)
-	at com.ae.fixtures.CatalogApi.products(CatalogApi.java:43)
-	at com.ae.specs.api.ProductsApiTest.tcApiProducts03_catalogueHas34UniqueProducts(ProductsApiTest.java:57)
+	at com.ae.specs.api.SearchApiTest.results(SearchApiTest.java:30)
+	at com.ae.specs.api.SearchApiTest.tcApiSearch03_resultsEqualCatalogueEntries(SearchApiTest.java:89)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
@@ -1611,8 +1990,32 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
 	... 8 more
 
+[ERROR] com.ae.specs.api.SearchApiTest.tcApiSearch02_caseInsensitiveAndCategory -- Time elapsed: 0.114 s <<< ERROR!
+com.google.gson.JsonSyntaxException: 
+com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:116)
+	at com.google.gson.JsonParser.parseString(JsonParser.java:92)
+	at com.ae.fixtures.CatalogApi.json(CatalogApi.java:22)
+	at com.ae.fixtures.CatalogApi.listOf(CatalogApi.java:35)
+	at com.ae.specs.api.SearchApiTest.results(SearchApiTest.java:30)
+	at com.ae.specs.api.SearchApiTest.tcApiSearch02_caseInsensitiveAndCategory(SearchApiTest.java:62)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1754)
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1550)
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:625)
+	at com.google.gson.stream.JsonReader.peek(JsonReader.java:507)
+	at com.google.gson.JsonParser.parseReader(JsonParser.java:111)
+	... 8 more
+
+[INFO] Running com.ae.specs.api.ProductsApiTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.785 s -- in com.ae.specs.api.ProductsApiTest
 [INFO] Running com.ae.specs.SmokeSanityTest
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.827 s -- in com.ae.specs.SmokeSanityTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.482 s -- in com.ae.specs.SmokeSanityTest
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -1621,27 +2024,27 @@ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
 Call log:
   - Locator.expect with timeout 5000ms
   - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Brands").setExact(true))
-[ERROR]   CartTest.tcCart02_viewCartFromModal:111->addFromGrid:65 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 15000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Added!"))
-[ERROR]   CartTest.tcCart03_continueShopping:123->addFromGrid:65 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 15000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Added!"))
-[ERROR]   CartTest.tcCart09b_quantityNegative:262 Locator expected to have count: 0
-Received: 1
-
+[ERROR]   CartTest.tcCart01_addTwoProducts:95 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table tbody tr").locator(".cart_quantity").filter(new Locator.FilterOptions().setHasText(Pattern.compile("-")))
-    9 × locator resolved to 1 element
-      - unexpected value "1"
+  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
+[ERROR]   CartTest.tcCart06_removeProducts:173->openProductsAndListNames:57 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for locator(".features_items .product-image-wrapper").first().locator(".productinfo").locator("p")
+[ERROR]   CartTest.tcCart09b_quantityNegative:255->openProductOne:231 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for locator(".product-information").getByRole(AriaRole.HEADING)
 [ERROR]   CartTest.tcCart09c_quantityNonNumeric:280 
 Expecting actual:
   500
 to be less than:
   500 
+[ERROR]   CategoriesTest.tcCategories04_categorySidebarOnProducts:146 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Category").setExact(true))
 [ERROR]   CategoriesTest.tcCategories07a_malformedIdAbc:200->assertMalformedIdIsClean:221->assertCleanPage:71 
 Expecting actual:
   "<!DOCTYPE html><html lang="en"><head>
@@ -2250,25 +2653,39 @@ Expecting actual:
 not to contain:
   "DEBUG = True"
 
-[ERROR]   CheckoutTest.tcCheckout03_continueOnCart:147->addFirstProductAndOpenCart:76 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
-[ERROR]   InvoiceTest.tcInvoice03_twiceIdentical:115->orderAs:70 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for locator("#cart_info_table").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Blue Top").setExact(true))
-[ERROR]   InvoiceTest.tcInvoice07_noSession:188->orderAs:70 Locator expected to be visible
+[ERROR]   CheckoutTest.tcCheckout08_emptyCartLoggedIn:263->loginByUi:62 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
   - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
+[ERROR]   CheckoutTest.tcCheckout10_reloadAndBack:300->loggedInUserOnCheckout:83->loginByUi:64 Locator expected to contain text: Logged in as AE Tester 1795607698428-32
+Received: <element(s) not found>
+
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
+[ERROR]   InvoiceTest.tcInvoice07_noSession:199 
+Expecting actual:
+  "Hi , Your total purchase amount is 500. Thank you"
+not to contain:
+  "purchase amount is 500"
+
 [ERROR]   InvoiceTest.tcInvoice08_forgedAmount:219 
 Expecting actual:
-  "Hi Inv1113855524158x7 Payer, Your total purchase amount is 999999. Thank you"
+  "Hi Inv1152116160950x7 Payer, Your total purchase amount is 999999. Thank you"
 not to contain:
   "purchase amount is 999999"
 
-[ERROR]   LoginTest.tcLogin06_sessionPersists:155->assertLoggedIn:50 Locator expected to contain text: Logged in as AE Tester 1795525351920-17
+[ERROR]   LoginTest.tcLogin11_loggedInOpensLogin:220 Locator expected to contain text: Logged in as AE Tester 1795607567066-19
+Received: <element(s) not found>
+
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
+[ERROR]   LogoutTest.tcLogout02_headerLoggedOut:68->loggedInUser:41 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
+[ERROR]   LogoutTest.tcLogout06_loginAgain:118->loggedInUser:43 Locator expected to contain text: Logged in as AE Tester 1795607845170-39
 Received: <element(s) not found>
 
 Call log:
@@ -2280,10 +2697,10 @@ Expecting actual:
 not to contain:
   "KeyError"
 
-[ERROR]   OrderTest.tcOrder02_loginOrderDelete:200 Locator expected to be visible
+[ERROR]   OrderTest.tcOrder01_registerThenOrder:165 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName("Signup / Login"))
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("recommended items"))
 [ERROR]   OrderTest.tcOrder06_nonNumericCard:271 Page URL expected to be: https://www.automationexercise.com/payment
 Received: https://www.automationexercise.com/payment_done/500
 
@@ -2308,6 +2725,13 @@ Call log:
   - waiting for locator(":root")
     9 × locator resolved to <html lang="en">…</html>
       - unexpected value "https://www.automationexercise.com/payment_done/0"
+[ERROR]   OrderTest.tcOrder10_reloadAndBack:325->loggedInUserOnPayment:110->loginByUi:81 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
+[ERROR]   ProductsTest.tcProducts08_everyIdOpens:175 [status for id 41] 
+expected: 200
+ but was: 503
 [ERROR]   ProductsTest.tcProducts10_nonNumericId:209 
 Expecting actual:
   "<!DOCTYPE html><html lang="en"><head>
@@ -2612,20 +3036,10 @@ Expecting actual:
 not to contain:
   "DEBUG = True"
 
-[ERROR]   RegisterTest.tcRegister12_uiSignupDetailsStored:307->signUpToAccountCreated:79 Locator expected to be visible
+[ERROR]   RegisterTest.tcRegister10_cartKeptAfterRegistering:279->signUpAndContinue:83->signUpToAccountCreated:76->reachSignupForm:71 Locator expected to be visible
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Account Created!"))
-[ERROR]   ReviewsTest.tcReviews07_loggedIn:231 Locator expected to contain text: Logged in as AE Tester 1795526315832-61
-Received: <element(s) not found>
-
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.BANNER).getByText("Logged in as")
-[ERROR]   SearchTest.tcSearch03_caseInsensitive:126->searchAndWait:49 Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Searched Products"))
+  - waiting for getByText("Enter Account Information")
 [ERROR]   SearchTest.tcSearch07_ampersand:198 Page URL expected to match regex: ^.*/products\?search=%26$
 Received: https://www.automationexercise.com/products?search=&
 
@@ -2637,28 +3051,82 @@ Call log:
 [ERROR] Errors: 
 [ERROR]   AccountApiTest.cleanup:36 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
-[ERROR]   ProductsApiTest.tcApiProducts03_catalogueHas34UniqueProducts:57 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+[ERROR]   AccountApiTest.tcApiAccount03_updateChangesNameCityAddress:157->userOf:96->json:85 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
-[ERROR]   ProductsApiTest.tcApiProducts04_postRejected:74 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+[ERROR]   AccountApiTest.tcApiAccount04_lifecycle:166->assertBody:89->json:85 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
 See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
-[ERROR]   InvoiceTest.tcInvoice01_downloadIsTxt:88->orderAs:70 » Timeout Error {
+[ERROR]   AccountApiTest.tcApiAccount05_deleteWithCorrectCredentials:186->registeredUser:48 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   AuthApiTest.cleanup:34 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   BrandsApiTest.tcApiBrands01_getReturnsBrandsArray:44 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   SearchApiTest.tcApiSearch02_caseInsensitiveAndCategory:62->results:30 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   SearchApiTest.tcApiSearch03_resultsEqualCatalogueEntries:89->results:30 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   SearchApiTest.tcApiSearch05_emptySearchTerm:121 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   CategoriesTest.tcCategories08_everySubcategoryLinkResolves:229->apiProducts:51 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   InvoiceTest.tcInvoice02_contentHasNameAndTotal:101->newInvoiceUser:50 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   LoginTest.tcLogin09_deletedAccount:190 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   OrderTest.tcOrder03_registerDuringCheckout:211->addProductAndOpenCart:89 » Timeout Error {
   message='Timeout 30000ms exceeded.
   name='TimeoutError
   stack='TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (/tmp/playwright-java-7027669168194805065/package/lib/server/progress.js:75:26)
-    at Frame.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/frames.js:1072:23)
-    at FrameDispatcher.fill (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/frameDispatcher.js:170:30)
-    at FrameDispatcher._handleCommand (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:94:40)
-    at DispatcherConnection.dispatch (/tmp/playwright-java-7027669168194805065/package/lib/server/dispatchers/dispatcher.js:361:39)
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
 }
 Call log:
--   - waiting for locator("textarea[name='message']")
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
 
-[ERROR]   InvoiceTest.tcInvoice04_continueAfterDownload:133->orderAs:70 » Timeout Timeout 30000ms exceeded
-[ERROR]   InvoiceTest.tcInvoice05_directFetchSameSession:147->newInvoiceUser:50 » JsonSyntax com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $
-See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json
+[ERROR]   OrderTest.tcOrder04_continueAfterOrder:236->loggedInUserOnPayment:111->addProductAndOpenCart:89 » Timeout Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
+
+[ERROR]   SubscriptionTest.tcSubscription04_invalidEmail:69 » Timeout Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
+
+[ERROR]   SubscriptionTest.tcSubscription06_placementAndInput:97 » Timeout Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (/tmp/playwright-java-18151262070458016930/package/lib/server/progress.js:75:26)
+    at Frame.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/frames.js:629:23)
+    at FrameDispatcher.waitForSelector (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/frameDispatcher.js:106:103)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-18151262070458016930/package/lib/server/dispatchers/dispatcher.js:361:39)
+}
+Call log:
+-   - waiting for getByRole(AriaRole.CONTENTINFO)
+
 [INFO] 
-[ERROR] Tests run: 194, Failures: 22, Errors: 6, Skipped: 0
+[ERROR] Tests run: 194, Failures: 25, Errors: 16, Skipped: 0
 [INFO] 
 [ERROR] There are test failures.
 
@@ -2667,6 +3135,6 @@ See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dump
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  23:18 min
-[INFO] Finished at: 2026-11-24T13:22:40Z
+[INFO] Total time:  26:55 min
+[INFO] Finished at: 2026-11-25T12:15:33Z
 [INFO] ------------------------------------------------------------------------
