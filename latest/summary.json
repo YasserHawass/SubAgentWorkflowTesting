@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-26T12:04:07+00:00",
+  "generatedAt": "2026-11-27T11:53:09+00:00",
   "commit": "c0f2900e967e536d8d484490977ed7f870408511",
-  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/45811933835",
+  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/45990887620",
   "result": "red",
   "totals": {
-    "passed": 164,
-    "failed": 30,
+    "passed": 158,
+    "failed": 36,
     "skipped": 0
   },
   "perClass": {
@@ -20,8 +20,8 @@
       "skipped": 0
     },
     "AuthApiTest": {
-      "passed": 9,
-      "failed": 2,
+      "passed": 10,
+      "failed": 1,
       "skipped": 0
     },
     "BrandsApiTest": {
@@ -40,38 +40,38 @@
       "skipped": 0
     },
     "BrandsTest": {
-      "passed": 8,
-      "failed": 1,
+      "passed": 9,
+      "failed": 0,
       "skipped": 0
     },
     "CartTest": {
-      "passed": 10,
-      "failed": 5,
-      "skipped": 0
-    },
-    "CategoriesTest": {
-      "passed": 6,
+      "passed": 11,
       "failed": 4,
       "skipped": 0
     },
+    "CategoriesTest": {
+      "passed": 7,
+      "failed": 3,
+      "skipped": 0
+    },
     "CheckoutTest": {
-      "passed": 10,
-      "failed": 0,
+      "passed": 7,
+      "failed": 3,
       "skipped": 0
     },
     "ContactUsTest": {
-      "passed": 10,
-      "failed": 1,
+      "passed": 11,
+      "failed": 0,
       "skipped": 0
     },
     "InvoiceTest": {
-      "passed": 3,
-      "failed": 5,
+      "passed": 2,
+      "failed": 6,
       "skipped": 0
     },
     "LoginTest": {
-      "passed": 12,
-      "failed": 0,
+      "passed": 11,
+      "failed": 1,
       "skipped": 0
     },
     "LogoutTest": {
@@ -80,13 +80,13 @@
       "skipped": 0
     },
     "OrderTest": {
-      "passed": 7,
-      "failed": 3,
+      "passed": 3,
+      "failed": 7,
       "skipped": 0
     },
     "ProductsTest": {
-      "passed": 9,
-      "failed": 2,
+      "passed": 8,
+      "failed": 3,
       "skipped": 0
     },
     "RegisterTest": {
@@ -100,8 +100,8 @@
       "skipped": 0
     },
     "ScrollTest": {
-      "passed": 6,
-      "failed": 0,
+      "passed": 5,
+      "failed": 1,
       "skipped": 0
     },
     "SearchTest": {
@@ -117,32 +117,12 @@
   },
   "failures": [
     {
-      "id": "TC-APIAUTH-11",
+      "id": "TC-APIAUTH-04",
       "class": "AuthApiTest",
-      "method": "tcApiAuth11_deletedAccountCannotVerify",
+      "method": "tcApiAuth04_missingPasswordReturns400",
       "status": "failed",
-      "timeSec": 4.349,
+      "timeSec": 0.064,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
-      "known": false,
-      "bug": ""
-    },
-    {
-      "id": "TC-APIAUTH-01",
-      "class": "AuthApiTest",
-      "method": "tcApiAuth01_validCredentialsReturnUserExists",
-      "status": "failed",
-      "timeSec": 1.702,
-      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
-      "known": false,
-      "bug": ""
-    },
-    {
-      "id": "TC-BRANDS-07",
-      "class": "BrandsTest",
-      "method": "tcBrands07_addBrandProductToCart",
-      "status": "failed",
-      "timeSec": 5.326,
-      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Brands\").setExact(true))",
       "known": false,
       "bug": ""
     },
@@ -151,8 +131,8 @@
       "class": "CartTest",
       "method": "tcCart09c_quantityNonNumeric",
       "status": "failed",
-      "timeSec": 3.854,
-      "message": "Expecting actual: 500 to be less than: 500",
+      "timeSec": 2.821,
+      "message": "Expecting actual: 503 to be less than: 500",
       "known": true,
       "bug": "tests/reports/bugs/cart-2.md"
     },
@@ -161,58 +141,38 @@
       "class": "CartTest",
       "method": "tcCart12_differentQuantities",
       "status": "failed",
-      "timeSec": 12.621,
+      "timeSec": 5.277,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
     },
     {
-      "id": "TC-CART-10",
+      "id": "TC-CART-06",
       "class": "CartTest",
-      "method": "tcCart10_guestCartSurvivesLogin",
+      "method": "tcCart06_removeProducts",
       "status": "failed",
-      "timeSec": 2.375,
-      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
+      "timeSec": 5.366,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
     },
     {
-      "id": "TC-CART-08",
+      "id": "TC-CART-02",
       "class": "CartTest",
-      "method": "tcCart08_recommendedItem",
+      "method": "tcCart02_viewCartFromModal",
       "status": "failed",
-      "timeSec": 9.736,
-      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#cart_info_table\").getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Stylish Dress\").setExact(true))",
+      "timeSec": 5.343,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
-    },
-    {
-      "id": "TC-CART-09",
-      "class": "CartTest",
-      "method": "tcCart09b_quantityNegative",
-      "status": "failed",
-      "timeSec": 11.376,
-      "message": "Locator expected to have count: 0 Received: 1 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#cart_info_table tbody tr\").locator(\".cart_quantity\").filter(new Locator.FilterOptions().setHasText(Pattern.compile(\"-\"))) 9 \u00d7 locator resolved to 1 element - unexpected value \"1\"",
-      "known": true,
-      "bug": "tests/reports/bugs/cart-1.md"
     },
     {
       "id": "TC-CATEGORIES-08",
       "class": "CategoriesTest",
       "method": "tcCategories08_everySubcategoryLinkResolves",
       "status": "failed",
-      "timeSec": 27.677,
-      "message": "Locator expected to have text matching regex: ^\\s*Kids\\s+\\-\\s+Tops\\s+&\\s+Shirts\\s+Products\\s*$ Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(Pattern.compile(\"-.*Products\")))",
-      "known": false,
-      "bug": ""
-    },
-    {
-      "id": "TC-CATEGORIES-04",
-      "class": "CategoriesTest",
-      "method": "tcCategories04_categorySidebarOnProducts",
-      "status": "failed",
-      "timeSec": 8.977,
-      "message": "Locator expected to have text matching regex: ^\\s*Kids\\s+\\-\\s+Dress\\s+Products\\s*$ Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(Pattern.compile(\"-.*Products\")))",
+      "timeSec": 31.684,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-16218950010888984982/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-16218950010888984982/package/lib/server/frames.",
       "known": false,
       "bug": ""
     },
@@ -221,7 +181,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07a_malformedIdAbc",
       "status": "failed",
-      "timeSec": 1.403,
+      "timeSec": 1.023,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /category_products/abc</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
@@ -231,18 +191,48 @@
       "class": "CategoriesTest",
       "method": "tcCategories07c_malformedIdMinusOne",
       "status": "failed",
-      "timeSec": 1.196,
+      "timeSec": 1.194,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /category_products/-1</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:1",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
     },
     {
-      "id": "TC-CONTACTUS-05",
-      "class": "ContactUsTest",
-      "method": "tcContactUs05_invalidEmail",
+      "id": "TC-CHECKOUT-09",
+      "class": "CheckoutTest",
+      "method": "tcCheckout09_guestDirect",
       "status": "failed",
-      "timeSec": 30.344,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-8630246228989348180/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-8630246228989348180/package/lib/server/frames.js:",
+      "timeSec": 5.423,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Address Details\").setExact(true))",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-CHECKOUT-02",
+      "class": "CheckoutTest",
+      "method": "tcCheckout02_promptLeadsToLoginCartKept",
+      "status": "failed",
+      "timeSec": 14.956,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779313654-28 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-CHECKOUT-08",
+      "class": "CheckoutTest",
+      "method": "tcCheckout08_emptyCartLoggedIn",
+      "status": "failed",
+      "timeSec": 9.434,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779328609-29 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-INVOICE-05",
+      "class": "InvoiceTest",
+      "method": "tcInvoice05_directFetchSameSession",
+      "status": "failed",
+      "timeSec": 19.97,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"[data-qa='pay-button']\")",
       "known": false,
       "bug": ""
     },
@@ -251,8 +241,8 @@
       "class": "InvoiceTest",
       "method": "tcInvoice04_continueAfterDownload",
       "status": "failed",
-      "timeSec": 8.801,
-      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Login to your account\"))",
+      "timeSec": 9.252,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779873685-55 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
       "known": false,
       "bug": ""
     },
@@ -261,7 +251,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice02_contentHasNameAndTotal",
       "status": "failed",
-      "timeSec": 45.866,
+      "timeSec": 46.196,
       "message": "Timeout 30000ms exceeded",
       "known": false,
       "bug": ""
@@ -271,8 +261,8 @@
       "class": "InvoiceTest",
       "method": "tcInvoice08_forgedAmount",
       "status": "failed",
-      "timeSec": 11.255,
-      "message": "Expecting actual: \"Hi Inv1705370368447x7 Payer, Your total purchase amount is 999999. Thank you\" not to contain: \"purchase amount is 999999\"",
+      "timeSec": 8.507,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779944218-58 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
       "known": true,
       "bug": "tests/reports/bugs/invoice-2.md"
     },
@@ -281,8 +271,8 @@
       "class": "InvoiceTest",
       "method": "tcInvoice07_noSession",
       "status": "failed",
-      "timeSec": 46.88,
-      "message": "Timeout 30000ms exceeded",
+      "timeSec": 20.777,
+      "message": "Expecting actual: \"Hi , Your total purchase amount is 500. Thank you\" not to contain: \"purchase amount is 500\"",
       "known": true,
       "bug": "tests/reports/bugs/invoice-1.md"
     },
@@ -291,8 +281,18 @@
       "class": "InvoiceTest",
       "method": "tcInvoice03_twiceIdentical",
       "status": "failed",
-      "timeSec": 51.312,
-      "message": "Timeout 30000ms exceeded",
+      "timeSec": 1.61,
+      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-LOGIN-03",
+      "class": "LoginTest",
+      "method": "tcLogin03_wrongPasswordRejected",
+      "status": "failed",
+      "timeSec": 8.619,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByText(\"Your email or password is incorrect!\")",
       "known": false,
       "bug": ""
     },
@@ -301,17 +301,27 @@
       "class": "LogoutTest",
       "method": "tcLogout08_logoutWhileLoggedOut",
       "status": "failed",
-      "timeSec": 1.78,
+      "timeSec": 1.148,
       "message": "Expecting actual: \"KeyError at /logout\" not to contain: \"KeyError\"",
       "known": true,
       "bug": "tests/reports/bugs/logout-1.md"
+    },
+    {
+      "id": "TC-ORDER-05",
+      "class": "OrderTest",
+      "method": "tcOrder05_emptyFields",
+      "status": "failed",
+      "timeSec": 1.981,
+      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
+      "known": false,
+      "bug": ""
     },
     {
       "id": "TC-ORDER-09",
       "class": "OrderTest",
       "method": "tcOrder09_paymentEmptyCart",
       "status": "failed",
-      "timeSec": 15.383,
+      "timeSec": 18.11,
       "message": "Page URL expected not to match regex: .*/payment_done/\\d+$ Received: https://www.automationexercise.com/payment_done/0 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automationexercise.com",
       "known": true,
       "bug": "tests/reports/bugs/order-3.md"
@@ -321,28 +331,68 @@
       "class": "OrderTest",
       "method": "tcOrder07_pastExpiry",
       "status": "failed",
-      "timeSec": 25.016,
+      "timeSec": 28.237,
       "message": "Page URL expected to be: https://www.automationexercise.com/payment Received: https://www.automationexercise.com/payment_done/500 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automatione",
       "known": true,
       "bug": "tests/reports/bugs/order-2.md"
+    },
+    {
+      "id": "TC-ORDER-03",
+      "class": "OrderTest",
+      "method": "tcOrder03_registerDuringCheckout",
+      "status": "failed",
+      "timeSec": 55.084,
+      "message": "Timeout 30000ms exceeded",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-ORDER-10",
+      "class": "OrderTest",
+      "method": "tcOrder10_reloadAndBack",
+      "status": "failed",
+      "timeSec": 21.816,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"[data-qa='pay-button']\")",
+      "known": false,
+      "bug": ""
     },
     {
       "id": "TC-ORDER-06",
       "class": "OrderTest",
       "method": "tcOrder06_nonNumericCard",
       "status": "failed",
-      "timeSec": 26.75,
+      "timeSec": 26.792,
       "message": "Page URL expected to be: https://www.automationexercise.com/payment Received: https://www.automationexercise.com/payment_done/500 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automatione",
       "known": true,
       "bug": "tests/reports/bugs/order-1.md"
+    },
+    {
+      "id": "TC-ORDER-01",
+      "class": "OrderTest",
+      "method": "tcOrder01_registerThenOrder",
+      "status": "failed",
+      "timeSec": 14.549,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779706923-50 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-PRODUCTS-07",
+      "class": "ProductsTest",
+      "method": "tcProducts07_quantityInput",
+      "status": "failed",
+      "timeSec": 0.237,
+      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
+      "known": false,
+      "bug": ""
     },
     {
       "id": "TC-PRODUCTS-08",
       "class": "ProductsTest",
       "method": "tcProducts08_everyIdOpens",
       "status": "failed",
-      "timeSec": 0.253,
-      "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
+      "timeSec": 4.487,
+      "message": "[status for id 5] expected: 200 but was: 503",
       "known": false,
       "bug": ""
     },
@@ -351,48 +401,58 @@
       "class": "ProductsTest",
       "method": "tcProducts10_nonNumericId",
       "status": "failed",
-      "timeSec": 1.386,
+      "timeSec": 1.481,
       "message": "Expecting actual: \"<!DOCTYPE html><html lang=\"en\"><head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <title>Page not found at /product_details/abc</title> <meta name=\"robots\" content=\"NONE,NOARCHIVE\"> <style type=\"text/css\"> html * { padding:0; margin:0; } body * { padding:10",
       "known": true,
       "bug": "tests/reports/bugs/products-1.md"
     },
     {
-      "id": "TC-REGISTER-10",
+      "id": "TC-REGISTER-09",
       "class": "RegisterTest",
-      "method": "tcRegister10_cartKeptAfterRegistering",
+      "method": "tcRegister09_sessionPersists",
       "status": "failed",
-      "timeSec": 13.619,
-      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByText(\"Enter Account Information\")",
+      "timeSec": 14.717,
+      "message": "Locator expected to contain text: Logged in as AE Tester 1795779113516-14 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByText(\"Logged in as\")",
+      "known": false,
+      "bug": ""
+    },
+    {
+      "id": "TC-REVIEWS-06",
+      "class": "ReviewsTest",
+      "method": "tcReviews06_notDisplayedAfterReload",
+      "status": "failed",
+      "timeSec": 10.978,
+      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName(\"Write Your Review\"))",
       "known": false,
       "bug": ""
     },
     {
       "id": "TC-REVIEWS-04",
       "class": "ReviewsTest",
-      "method": "tcReviews04b_emailAt",
+      "method": "tcReviews04c_emailSpace",
       "status": "failed",
-      "timeSec": 30.356,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-8630246228989348180/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-8630246228989348180/package/lib/server/frames.js",
+      "timeSec": 30.351,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-16218950010888984982/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-16218950010888984982/package/lib/server/frames.",
       "known": false,
       "bug": ""
     },
     {
-      "id": "TC-REVIEWS-07",
-      "class": "ReviewsTest",
-      "method": "tcReviews07_loggedIn",
+      "id": "TC-SCROLL-01",
+      "class": "ScrollTest",
+      "method": "tcScroll01_withArrow",
       "status": "failed",
-      "timeSec": 33.286,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-8630246228989348180/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-8630246228989348180/package/lib/server/frames.js",
+      "timeSec": 5.361,
+      "message": "Locator expected to be in viewport Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#slider-carousel .item.active\").getByRole(AriaRole.HEADING, new Locator.GetByRoleOptions().setName(\"Full-Fledged practice website for Automation Engineers\"))",
       "known": false,
       "bug": ""
     },
     {
-      "id": "TC-SEARCH-05",
+      "id": "TC-SEARCH-06",
       "class": "SearchTest",
-      "method": "tcSearch05_noMatches",
+      "method": "tcSearch06_emptySearch",
       "status": "failed",
-      "timeSec": 7.715,
-      "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"All Products\"))",
+      "timeSec": 30.256,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-16218950010888984982/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-16218950010888984982/package/lib/server/frames.",
       "known": false,
       "bug": ""
     },
@@ -401,40 +461,47 @@
       "class": "SearchTest",
       "method": "tcSearch07_ampersand",
       "status": "failed",
-      "timeSec": 11.765,
+      "timeSec": 12.344,
       "message": "Page URL expected to match regex: ^.*/products\\?search=%26$ Received: https://www.automationexercise.com/products?search=& Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"https://www.automationexercise",
       "known": true,
       "bug": "tests/reports/bugs/search-1.md"
     },
     {
-      "id": "TC-SEARCH-04",
+      "id": "TC-SEARCH-07",
       "class": "SearchTest",
-      "method": "tcSearch04_partialTermSuperset",
+      "method": "tcSearch07_specialCharacters",
       "status": "failed",
-      "timeSec": 11.518,
+      "timeSec": 14.056,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Searched Products\"))",
       "known": false,
       "bug": ""
     }
   ],
   "newFailures": [
-    "TC-APIAUTH-11",
-    "TC-APIAUTH-01",
-    "TC-BRANDS-07",
+    "TC-APIAUTH-04",
     "TC-CART-12",
-    "TC-CART-10",
-    "TC-CART-08",
+    "TC-CART-06",
+    "TC-CART-02",
     "TC-CATEGORIES-08",
-    "TC-CATEGORIES-04",
-    "TC-CONTACTUS-05",
+    "TC-CHECKOUT-09",
+    "TC-CHECKOUT-02",
+    "TC-CHECKOUT-08",
+    "TC-INVOICE-05",
     "TC-INVOICE-04",
     "TC-INVOICE-02",
     "TC-INVOICE-03",
+    "TC-LOGIN-03",
+    "TC-ORDER-05",
+    "TC-ORDER-03",
+    "TC-ORDER-10",
+    "TC-ORDER-01",
+    "TC-PRODUCTS-07",
     "TC-PRODUCTS-08",
-    "TC-REGISTER-10",
+    "TC-REGISTER-09",
+    "TC-REVIEWS-06",
     "TC-REVIEWS-04",
-    "TC-REVIEWS-07",
-    "TC-SEARCH-05",
-    "TC-SEARCH-04"
+    "TC-SCROLL-01",
+    "TC-SEARCH-06",
+    "TC-SEARCH-07"
   ]
 }
