@@ -4,6 +4,7 @@ Published by `.github/workflows/tests.yml`. Latest: [latest/summary.md](latest/s
 
 | Run | Commit | Passed | Failed | Skipped | New failures |
 |---|---|---|---|---|---|
+| 🔴 [2026-12-03_69_c0f2900](runs/2026-12-03_69_c0f2900/summary.md) | c0f2900 | 178 | 16 | 0 | TC-BRANDS-08, TC-REGISTER-07, TC-SCROLL-01, TC-SEARCH-02 |
 | 🟡 [2026-12-01_68_c0f2900](runs/2026-12-01_68_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🔴 [2026-11-30_67_c0f2900](runs/2026-11-30_67_c0f2900/summary.md) | c0f2900 | 167 | 27 | 0 | TC-APIACCOUNT-07, TC-APIACCOUNT-11, TC-APISEARCH-04, TC-APISEARCH-06, TC-CHECKOUT-02, TC-INVOICE-05, TC-LOGIN-06, TC-LOGIN-05, TC-LOGOUT-07, TC-ORDER-04, TC-REGISTER-02, TC-REVIEWS-03, TC-REVIEWS-06, TC-SEARCH-09, TC-SEARCH-07 |
 | 🟡 [2026-11-29_66_c0f2900](runs/2026-11-29_66_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
@@ -33,4 +34,3 @@ Published by `.github/workflows/tests.yml`. Latest: [latest/summary.md](latest/s
 | 🔴 [2026-11-05_42_c0f2900](runs/2026-11-05_42_c0f2900/summary.md) | c0f2900 | 181 | 13 | 0 | TC-PRODUCTS-08 |
 | 🟡 [2026-11-03_40_c0f2900](runs/2026-11-03_40_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🔴 [2026-11-02_39_c0f2900](runs/2026-11-02_39_c0f2900/summary.md) | c0f2900 | 181 | 13 | 0 | TC-INVOICE-06 |
-| 🔴 [2026-11-01_38_c0f2900](runs/2026-11-01_38_c0f2900/summary.md) | c0f2900 | 181 | 13 | 0 | TC-CHECKOUT-03 |
