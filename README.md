@@ -4,6 +4,7 @@ Published by `.github/workflows/tests.yml`. Latest: [latest/summary.md](latest/s
 
 | Run | Commit | Passed | Failed | Skipped | New failures |
 |---|---|---|---|---|---|
+| 🔴 [2026-12-07_73_c0f2900](runs/2026-12-07_73_c0f2900/summary.md) | c0f2900 | 167 | 27 | 0 | TC-APIACCOUNT-07, TC-APIACCOUNT-12, TC-CHECKOUT-04, TC-LOGIN-02, TC-LOGIN-04, TC-LOGOUT-04, TC-LOGOUT-06, TC-ORDER-05, TC-PRODUCTS-06, TC-PRODUCTS-03, TC-PRODUCTS-04, TC-REGISTER-11, TC-REGISTER-06, TC-SCROLL-02, TC-SCROLL-03 |
 | 🟡 [2026-12-06_72_c0f2900](runs/2026-12-06_72_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🟡 [2026-12-05_71_c0f2900](runs/2026-12-05_71_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🔴 [2026-12-04_70_c0f2900](runs/2026-12-04_70_c0f2900/summary.md) | c0f2900 | 160 | 34 | 0 | TC-APIACCOUNT-10, TC-APIACCOUNT-09, TC-APIACCOUNT-01, TC-APIBRANDS-06, TC-APIBRANDS-05, TC-APISEARCH-05, TC-CART-12, TC-CART-10, TC-CART-08, TC-CART-02, TC-CHECKOUT-07, TC-CONTACTUS-06, TC-INVOICE-06, TC-LOGIN-06, TC-LOGIN-07, TC-LOGIN-02, TC-LOGOUT-03, TC-ORDER-02, TC-ORDER-01, TC-REVIEWS-01, TC-SEARCH-06, TC-SUBSCRIPTION-02 |
@@ -33,4 +34,3 @@ Published by `.github/workflows/tests.yml`. Latest: [latest/summary.md](latest/s
 | 🟡 [2026-11-09_46_c0f2900](runs/2026-11-09_46_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🟡 [2026-11-08_45_c0f2900](runs/2026-11-08_45_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
 | 🟡 [2026-11-07_44_c0f2900](runs/2026-11-07_44_c0f2900/summary.md) | c0f2900 | 182 | 12 | 0 | — |
-| 🔴 [2026-11-06_43_c0f2900](runs/2026-11-06_43_c0f2900/summary.md) | c0f2900 | 181 | 13 | 0 | TC-LOGIN-06 |
