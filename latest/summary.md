@@ -1,8 +1,8 @@
-# Test run 🔴 red
+# Test run 🟡 green-with-known-bugs
 
-Commit `c0f2900` · 2026-12-10T17:34:14+00:00 · [workflow run](https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/48603011365)
+Commit `c0f2900` · 2026-12-11T18:57:17+00:00 · [workflow run](https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/48850615815)
 
-**180 passed · 14 failed · 0 skipped** (2 new, 12 known product bugs)
+**182 passed · 12 failed · 0 skipped** (0 new, 12 known product bugs)
 
 | Class | Passed | Failed | Skipped |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Commit `c0f2900` · 2026-12-10T17:34:14+00:00 · [workflow run](https://github.c
 | CheckoutTest | 10 | 0 | 0 |
 | ContactUsTest | 11 | 0 | 0 |
 | InvoiceTest | 6 | 2 | 0 |
-| LoginTest | 11 | 1 | 0 |
+| LoginTest | 12 | 0 | 0 |
 | LogoutTest | 7 | 1 | 0 |
 | OrderTest | 7 | 3 | 0 |
 | ProductsApiTest | 6 | 0 | 0 |
@@ -23,7 +23,7 @@ Commit `c0f2900` · 2026-12-10T17:34:14+00:00 · [workflow run](https://github.c
 | RegisterTest | 12 | 0 | 0 |
 | ReviewsTest | 12 | 0 | 0 |
 | ScrollTest | 6 | 0 | 0 |
-| SearchApiTest | 6 | 1 | 0 |
+| SearchApiTest | 7 | 0 | 0 |
 | SearchTest | 10 | 1 | 0 |
 | SmokeSanityTest | 1 | 0 | 0 |
 | SubscriptionTest | 6 | 0 | 0 |
@@ -32,14 +32,12 @@ Commit `c0f2900` · 2026-12-10T17:34:14+00:00 · [workflow run](https://github.c
 
 | TC id | Test | Known bug | Message |
 |---|---|---|---|
-| TC-APISEARCH-06 | SearchApiTest.tcApiSearch06_wrongMethods | **NEW** | com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 20 path $ See https:// |
 | TC-CART-09 | CartTest.tcCart09c_quantityNonNumeric | tests/reports/bugs/cart-2.md | Expecting actual: 500 to be less than: 500 |
 | TC-CART-09 | CartTest.tcCart09b_quantityNegative | tests/reports/bugs/cart-1.md | Locator expected to have count: 0 Received: 1 Call log: - Locator.expect with timeout 5000ms - waiting for locator("#cart_info_table tbody tr").locator(".cart_q |
 | TC-CATEGORIES-07 | CategoriesTest.tcCategories07a_malformedIdAbc | tests/reports/bugs/categories-1.md | Expecting actual: "<!DOCTYPE html><html lang="en"><head> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <title>Page not found at /category_ |
 | TC-CATEGORIES-07 | CategoriesTest.tcCategories07c_malformedIdMinusOne | tests/reports/bugs/categories-1.md | Expecting actual: "<!DOCTYPE html><html lang="en"><head> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <title>Page not found at /category_ |
-| TC-INVOICE-08 | InvoiceTest.tcInvoice08_forgedAmount | tests/reports/bugs/invoice-2.md | Expecting actual: "Hi Inv125794770834x7 Payer, Your total purchase amount is 999999. Thank you" not to contain: "purchase amount is 999999" |
+| TC-INVOICE-08 | InvoiceTest.tcInvoice08_forgedAmount | tests/reports/bugs/invoice-2.md | Expecting actual: "Hi Inv763101653891x7 Payer, Your total purchase amount is 999999. Thank you" not to contain: "purchase amount is 999999" |
 | TC-INVOICE-07 | InvoiceTest.tcInvoice07_noSession | tests/reports/bugs/invoice-1.md | Expecting actual: "Hi , Your total purchase amount is 500. Thank you" not to contain: "purchase amount is 500" |
-| TC-LOGIN-01 | LoginTest.tcLogin01_validCredentials | **NEW** | Locator expected to contain text: Logged in as AE Tester 1796923536147-20 Received: <element(s) not found> Call log: - Locator.expect with timeout 5000ms - wait |
 | TC-LOGOUT-08 | LogoutTest.tcLogout08_logoutWhileLoggedOut | tests/reports/bugs/logout-1.md | Expecting actual: "KeyError at /logout" not to contain: "KeyError" |
 | TC-ORDER-09 | OrderTest.tcOrder09_paymentEmptyCart | tests/reports/bugs/order-3.md | Page URL expected not to match regex: .*/payment_done/\d+$ Received: https://www.automationexercise.com/payment_done/0 Call log: - Locator.expect with timeout 5 |
 | TC-ORDER-07 | OrderTest.tcOrder07_pastExpiry | tests/reports/bugs/order-2.md | Page URL expected to be: https://www.automationexercise.com/payment Received: https://www.automationexercise.com/payment_done/500 Call log: - Locator.expect wit |
