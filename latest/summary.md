@@ -1,15 +1,15 @@
-# Test run 🟡 green-with-known-bugs
+# Test run 🔴 red
 
-Commit `c0f2900` · 2026-12-13T16:54:30+00:00 · [workflow run](https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/49135946588)
+Commit `c0f2900` · 2026-12-14T18:18:21+00:00 · [workflow run](https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/49355198241)
 
-**182 passed · 12 failed · 0 skipped** (0 new, 12 known product bugs)
+**181 passed · 13 failed · 0 skipped** (1 new, 12 known product bugs)
 
 | Class | Passed | Failed | Skipped |
 |---|---|---|---|
 | AccountApiTest | 12 | 0 | 0 |
 | AuthApiTest | 11 | 0 | 0 |
 | BrandsApiTest | 6 | 0 | 0 |
-| BrandsTest | 9 | 0 | 0 |
+| BrandsTest | 8 | 1 | 0 |
 | CartTest | 13 | 2 | 0 |
 | CategoriesTest | 8 | 2 | 0 |
 | CheckoutTest | 10 | 0 | 0 |
@@ -32,11 +32,12 @@ Commit `c0f2900` · 2026-12-13T16:54:30+00:00 · [workflow run](https://github.c
 
 | TC id | Test | Known bug | Message |
 |---|---|---|---|
+| TC-BRANDS-08 | BrandsTest.tcBrands08_everyApiBrandResolvesAndListsProducts | **NEW** | Locator expected to have text matching regex: ^\s*Brand\s+\-\s+Babyhug\s+Products\s*$ Received: <element(s) not found> Call log: - Locator.expect with timeout 5 |
 | TC-CART-09 | CartTest.tcCart09c_quantityNonNumeric | tests/reports/bugs/cart-2.md | Expecting actual: 500 to be less than: 500 |
 | TC-CART-09 | CartTest.tcCart09b_quantityNegative | tests/reports/bugs/cart-1.md | Locator expected to have count: 0 Received: 1 Call log: - Locator.expect with timeout 5000ms - waiting for locator("#cart_info_table tbody tr").locator(".cart_q |
 | TC-CATEGORIES-07 | CategoriesTest.tcCategories07a_malformedIdAbc | tests/reports/bugs/categories-1.md | Expecting actual: "<!DOCTYPE html><html lang="en"><head> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <title>Page not found at /category_ |
 | TC-CATEGORIES-07 | CategoriesTest.tcCategories07c_malformedIdMinusOne | tests/reports/bugs/categories-1.md | Expecting actual: "<!DOCTYPE html><html lang="en"><head> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <title>Page not found at /category_ |
-| TC-INVOICE-08 | InvoiceTest.tcInvoice08_forgedAmount | tests/reports/bugs/invoice-2.md | Expecting actual: "Hi Inv607141224554x7 Payer, Your total purchase amount is 999999. Thank you" not to contain: "purchase amount is 999999" |
+| TC-INVOICE-08 | InvoiceTest.tcInvoice08_forgedAmount | tests/reports/bugs/invoice-2.md | Expecting actual: "Hi Inv830209167171x7 Payer, Your total purchase amount is 999999. Thank you" not to contain: "purchase amount is 999999" |
 | TC-INVOICE-07 | InvoiceTest.tcInvoice07_noSession | tests/reports/bugs/invoice-1.md | Expecting actual: "Hi , Your total purchase amount is 500. Thank you" not to contain: "purchase amount is 500" |
 | TC-LOGOUT-08 | LogoutTest.tcLogout08_logoutWhileLoggedOut | tests/reports/bugs/logout-1.md | Expecting actual: "KeyError at /logout" not to contain: "KeyError" |
 | TC-ORDER-09 | OrderTest.tcOrder09_paymentEmptyCart | tests/reports/bugs/order-3.md | Page URL expected not to match regex: .*/payment_done/\d+$ Received: https://www.automationexercise.com/payment_done/0 Call log: - Locator.expect with timeout 5 |
