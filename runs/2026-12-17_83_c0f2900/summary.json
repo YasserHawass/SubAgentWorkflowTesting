@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-17T08:59:05+00:00",
+  "commit": "c0f2900e967e536d8d484490977ed7f870408511",
+  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/50015421826",
+  "result": "no-results",
+  "totals": {
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "perClass": {},
+  "failures": [],
+  "newFailures": []
+}
