@@ -141,20 +141,20 @@ Playwright Host validation warning:
 ║                                                                                                      ║
 ║ <3 Playwright Team                                                                                   ║
 ╚══════════════════════════════════════════════════════════════════════════════════════════════════════╝
-    at validateDependenciesLinux (/tmp/playwright-java-18294973393531435940/package/lib/server/registry/dependencies.js:216:9)
+    at validateDependenciesLinux (/tmp/playwright-java-13158360551706987781/package/lib/server/registry/dependencies.js:216:9)
     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
-    at async Registry._validateHostRequirements (/tmp/playwright-java-18294973393531435940/package/lib/server/registry/index.js:753:43)
-    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-18294973393531435940/package/lib/server/registry/index.js:851:7)
-    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-18294973393531435940/package/lib/server/registry/index.js:840:43)
-    at async t.<anonymous> (/tmp/playwright-java-18294973393531435940/package/lib/cli/program.js:137:7)
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.395 s -- in com.ae.specs.SmokeSanityTest
+    at async Registry._validateHostRequirements (/tmp/playwright-java-13158360551706987781/package/lib/server/registry/index.js:753:43)
+    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-13158360551706987781/package/lib/server/registry/index.js:851:7)
+    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-13158360551706987781/package/lib/server/registry/index.js:840:43)
+    at async t.<anonymous> (/tmp/playwright-java-13158360551706987781/package/lib/cli/program.js:137:7)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.714 s -- in com.ae.specs.SmokeSanityTest
 [INFO] Running com.ae.specs.ui.InvoiceTest
-[ERROR] Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 63.75 s <<< FAILURE! -- in com.ae.specs.ui.InvoiceTest
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice08_forgedAmount -- Time elapsed: 3.386 s <<< FAILURE!
+[ERROR] Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 64.53 s <<< FAILURE! -- in com.ae.specs.ui.InvoiceTest
+[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice08_forgedAmount -- Time elapsed: 3.837 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
-  "Hi Inv187738191765x7 Payer, Your total purchase amount is 999999. Thank you"
+  "Hi Inv162544451496x7 Payer, Your total purchase amount is 999999. Thank you"
 not to contain:
   "purchase amount is 999999"
 
@@ -163,7 +163,7 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession -- Time elapsed: 7.704 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.InvoiceTest.tcInvoice07_noSession -- Time elapsed: 8.428 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -177,8 +177,8 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.SearchTest
-[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 35.74 s <<< FAILURE! -- in com.ae.specs.ui.SearchTest
-[ERROR] com.ae.specs.ui.SearchTest.tcSearch07_ampersand -- Time elapsed: 8.127 s <<< FAILURE!
+[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 49.24 s <<< FAILURE! -- in com.ae.specs.ui.SearchTest
+[ERROR] com.ae.specs.ui.SearchTest.tcSearch07_ampersand -- Time elapsed: 9.047 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to match regex: ^.*/products\?search=%26$
 Received: https://www.automationexercise.com/products?search=&
@@ -199,14 +199,32 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.LoginTest
-[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 41.67 s -- in com.ae.specs.ui.LoginTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 38.58 s -- in com.ae.specs.ui.LoginTest
 [INFO] Running com.ae.specs.ui.CheckoutTest
-[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 42.89 s -- in com.ae.specs.ui.CheckoutTest
+[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 44.78 s <<< FAILURE! -- in com.ae.specs.ui.CheckoutTest
+[ERROR] com.ae.specs.ui.CheckoutTest.tcCheckout07_comment -- Time elapsed: 7.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
+	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
+	at com.ae.specs.ui.CheckoutTest.loginByUi(CheckoutTest.java:62)
+	at com.ae.specs.ui.CheckoutTest.loggedInUserOnCheckout(CheckoutTest.java:83)
+	at com.ae.specs.ui.CheckoutTest.tcCheckout07_comment(CheckoutTest.java:242)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
 [INFO] Running com.ae.specs.ui.ScrollTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.00 s -- in com.ae.specs.ui.ScrollTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.84 s -- in com.ae.specs.ui.ScrollTest
 [INFO] Running com.ae.specs.ui.OrderTest
-[ERROR] Tests run: 10, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 93.14 s <<< FAILURE! -- in com.ae.specs.ui.OrderTest
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder09_paymentEmptyCart -- Time elapsed: 12.31 s <<< FAILURE!
+[ERROR] Tests run: 10, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 78.62 s <<< FAILURE! -- in com.ae.specs.ui.OrderTest
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder09_paymentEmptyCart -- Time elapsed: 10.01 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected not to match regex: .*/payment_done/\d+$
 Received: https://www.automationexercise.com/payment_done/0
@@ -226,7 +244,7 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder07_pastExpiry -- Time elapsed: 13.59 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder07_pastExpiry -- Time elapsed: 11.17 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to be: https://www.automationexercise.com/payment
 Received: https://www.automationexercise.com/payment_done/500
@@ -246,7 +264,7 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.OrderTest.tcOrder06_nonNumericCard -- Time elapsed: 12.66 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.OrderTest.tcOrder06_nonNumericCard -- Time elapsed: 11.00 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Page URL expected to be: https://www.automationexercise.com/payment
 Received: https://www.automationexercise.com/payment_done/500
@@ -267,10 +285,10 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.RegisterTest
-[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 66.64 s -- in com.ae.specs.ui.RegisterTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 58.20 s -- in com.ae.specs.ui.RegisterTest
 [INFO] Running com.ae.specs.ui.LogoutTest
-[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 41.13 s <<< FAILURE! -- in com.ae.specs.ui.LogoutTest
-[ERROR] com.ae.specs.ui.LogoutTest.tcLogout08_logoutWhileLoggedOut -- Time elapsed: 0.981 s <<< FAILURE!
+[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 35.02 s <<< FAILURE! -- in com.ae.specs.ui.LogoutTest
+[ERROR] com.ae.specs.ui.LogoutTest.tcLogout08_logoutWhileLoggedOut -- Time elapsed: 1.212 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -284,26 +302,10 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.ContactUsTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.01 s -- in com.ae.specs.ui.ContactUsTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.954 s -- in com.ae.specs.ui.ContactUsTest
 [INFO] Running com.ae.specs.ui.CartTest
-[ERROR] Tests run: 15, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 48.27 s <<< FAILURE! -- in com.ae.specs.ui.CartTest
-[ERROR] com.ae.specs.ui.CartTest.tcCart07_emptyState -- Time elapsed: 5.312 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: 
-Locator expected to be visible
-Call log:
-  - Locator.expect with timeout 5000ms
-  - waiting for getByText("Cart is empty!")
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:402)
-	at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:397)
-	at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:782)
-	at com.ae.specs.ui.CartTest.tcCart07_emptyState(CartTest.java:202)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
-[ERROR] com.ae.specs.ui.CartTest.tcCart09c_quantityNonNumeric -- Time elapsed: 1.352 s <<< FAILURE!
+[ERROR] Tests run: 15, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 44.89 s <<< FAILURE! -- in com.ae.specs.ui.CartTest
+[ERROR] com.ae.specs.ui.CartTest.tcCart09c_quantityNonNumeric -- Time elapsed: 1.179 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -315,7 +317,26 @@ to be less than:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.CartTest.tcCart09b_quantityNegative -- Time elapsed: 6.130 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.CartTest.tcCart06_removeProducts -- Time elapsed: 8.378 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Locator expected to have count: 0
+Received: 1
+
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for locator("#cart_info_table tbody tr").filter(new Locator.FilterOptions().setHas(getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Blue Top").setExact(true))))
+    9 × locator resolved to 1 element
+      - unexpected value "1"
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.hasCount(LocatorAssertionsImpl.java:186)
+	at com.microsoft.playwright.assertions.LocatorAssertions.hasCount(LocatorAssertions.java:1510)
+	at com.ae.specs.ui.CartTest.tcCart06_removeProducts(CartTest.java:185)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.ae.specs.ui.CartTest.tcCart09b_quantityNegative -- Time elapsed: 6.054 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 Locator expected to have count: 0
 Received: 1
@@ -335,14 +356,14 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.SubscriptionTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.43 s -- in com.ae.specs.ui.SubscriptionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.81 s -- in com.ae.specs.ui.SubscriptionTest
 [INFO] Running com.ae.specs.ui.BrandsTest
-[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.05 s -- in com.ae.specs.ui.BrandsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.55 s -- in com.ae.specs.ui.BrandsTest
 [INFO] Running com.ae.specs.ui.ReviewsTest
-[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 41.00 s -- in com.ae.specs.ui.ReviewsTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.87 s -- in com.ae.specs.ui.ReviewsTest
 [INFO] Running com.ae.specs.ui.ProductsTest
-[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 19.27 s <<< FAILURE! -- in com.ae.specs.ui.ProductsTest
-[ERROR] com.ae.specs.ui.ProductsTest.tcProducts10_nonNumericId -- Time elapsed: 0.460 s <<< FAILURE!
+[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 17.58 s <<< FAILURE! -- in com.ae.specs.ui.ProductsTest
+[ERROR] com.ae.specs.ui.ProductsTest.tcProducts10_nonNumericId -- Time elapsed: 0.454 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -654,8 +675,8 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.ui.CategoriesTest
-[ERROR] Tests run: 10, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 20.63 s <<< FAILURE! -- in com.ae.specs.ui.CategoriesTest
-[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07a_malformedIdAbc -- Time elapsed: 0.481 s <<< FAILURE!
+[ERROR] Tests run: 10, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 19.16 s <<< FAILURE! -- in com.ae.specs.ui.CategoriesTest
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07a_malformedIdAbc -- Time elapsed: 0.312 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -968,7 +989,7 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
-[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07c_malformedIdMinusOne -- Time elapsed: 0.297 s <<< FAILURE!
+[ERROR] com.ae.specs.ui.CategoriesTest.tcCategories07c_malformedIdMinusOne -- Time elapsed: 0.300 s <<< FAILURE!
 java.lang.AssertionError: 
 
 Expecting actual:
@@ -1282,23 +1303,27 @@ not to contain:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 
 [INFO] Running com.ae.specs.api.ProductsApiTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.663 s -- in com.ae.specs.api.ProductsApiTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.224 s -- in com.ae.specs.api.ProductsApiTest
 [INFO] Running com.ae.specs.api.SearchApiTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.708 s -- in com.ae.specs.api.SearchApiTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.422 s -- in com.ae.specs.api.SearchApiTest
 [INFO] Running com.ae.specs.api.AuthApiTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.916 s -- in com.ae.specs.api.AuthApiTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.377 s -- in com.ae.specs.api.AuthApiTest
 [INFO] Running com.ae.specs.api.AccountApiTest
-[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.61 s -- in com.ae.specs.api.AccountApiTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.05 s -- in com.ae.specs.api.AccountApiTest
 [INFO] Running com.ae.specs.api.BrandsApiTest
-[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.673 s -- in com.ae.specs.api.BrandsApiTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.254 s -- in com.ae.specs.api.BrandsApiTest
 [INFO] 
 [INFO] Results:
 [INFO] 
 [ERROR] Failures: 
-[ERROR]   CartTest.tcCart07_emptyState:202 Locator expected to be visible
+[ERROR]   CartTest.tcCart06_removeProducts:185 Locator expected to have count: 0
+Received: 1
+
 Call log:
   - Locator.expect with timeout 5000ms
-  - waiting for getByText("Cart is empty!")
+  - waiting for locator("#cart_info_table tbody tr").filter(new Locator.FilterOptions().setHas(getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Blue Top").setExact(true))))
+    9 × locator resolved to 1 element
+      - unexpected value "1"
 [ERROR]   CartTest.tcCart09b_quantityNegative:262 Locator expected to have count: 0
 Received: 1
 
@@ -1920,6 +1945,10 @@ Expecting actual:
 not to contain:
   "DEBUG = True"
 
+[ERROR]   CheckoutTest.tcCheckout07_comment:242->loggedInUserOnCheckout:83->loginByUi:62 Locator expected to be visible
+Call log:
+  - Locator.expect with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Login to your account"))
 [ERROR]   InvoiceTest.tcInvoice07_noSession:199 
 Expecting actual:
   "Hi , Your total purchase amount is 500. Thank you"
@@ -1928,7 +1957,7 @@ not to contain:
 
 [ERROR]   InvoiceTest.tcInvoice08_forgedAmount:219 
 Expecting actual:
-  "Hi Inv187738191765x7 Payer, Your total purchase amount is 999999. Thank you"
+  "Hi Inv162544451496x7 Payer, Your total purchase amount is 999999. Thank you"
 not to contain:
   "purchase amount is 999999"
 
@@ -2275,7 +2304,7 @@ Call log:
     9 × locator resolved to <html lang="en">…</html>
       - unexpected value "https://www.automationexercise.com/products?search=&"
 [INFO] 
-[ERROR] Tests run: 194, Failures: 13, Errors: 0, Skipped: 0
+[ERROR] Tests run: 194, Failures: 14, Errors: 0, Skipped: 0
 [INFO] 
 [ERROR] There are test failures.
 
@@ -2284,6 +2313,6 @@ See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dump
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  10:29 min
-[INFO] Finished at: 2026-12-18T09:07:08Z
+[INFO] Total time:  09:40 min
+[INFO] Finished at: 2026-12-19T08:53:31Z
 [INFO] ------------------------------------------------------------------------
