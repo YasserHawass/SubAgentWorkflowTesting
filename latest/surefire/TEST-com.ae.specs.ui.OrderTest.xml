@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.ae.specs.ui.OrderTest" time="41.445" tests="10" errors="9" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.ae.specs.ui.OrderTest" time="42.408" tests="10" errors="9" skipped="0" failures="1">
   <properties>
     <property name="base.url" value="https://www.automationexercise.com"/>
     <property name="java.specification.version" value="17"/>
@@ -13,7 +13,7 @@
     <property name="java.vm.specification.version" value="17"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/temurin-17-jdk-amd64/lib"/>
-    <property name="sun.java.command" value="/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire/surefirebooter-20261220084837915_3.jar /home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire 2026-12-20T08-48-37_651-jvmRun1 surefire-20261220084837915_1tmp surefire_0-20261220084837915_2tmp"/>
+    <property name="sun.java.command" value="/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire/surefirebooter-20261221095006556_3.jar /home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire 2026-12-21T09-50-06_251-jvmRun1 surefire-20261221095006556_1tmp surefire_0-20261221095006556_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/test-classes:/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/classes:/home/runner/.m2/repository/com/microsoft/playwright/playwright/1.49.0/playwright-1.49.0.jar:/home/runner/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/runner/.m2/repository/com/microsoft/playwright/driver/1.49.0/driver-1.49.0.jar:/home/runner/.m2/repository/com/microsoft/playwright/driver-bundle/1.49.0/driver-bundle-1.49.0.jar:/home/runner/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/runner/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/runner/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/runner/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/runner/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/runner/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/runner/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/home/runner/.m2/repository/org/assertj/assertj-core/3.27.3/assertj-core-3.27.3.jar:/home/runner/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/home/runner/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -28,7 +28,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire/surefirebooter-20261220084837915_3.jar"/>
+    <property name="surefire.real.class.path" value="/home/runner/work/SubAgentWorkflowTesting/SubAgentWorkflowTesting/target/surefire/surefirebooter-20261221095006556_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.21.1+2"/>
     <property name="user.name" value="runner"/>
@@ -56,7 +56,7 @@
     <property name="java.class.version" value="61.0"/>
     <property name="maven.test.failure.ignore" value="true"/>
   </properties>
-  <testcase name="tcOrder05_emptyFields" classname="com.ae.specs.ui.OrderTest" time="0.733">
+  <testcase name="tcOrder05_emptyFields" classname="com.ae.specs.ui.OrderTest" time="1.151">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -69,7 +69,7 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder09_paymentEmptyCart" classname="com.ae.specs.ui.OrderTest" time="0.636">
+  <testcase name="tcOrder09_paymentEmptyCart" classname="com.ae.specs.ui.OrderTest" time="0.689">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -81,7 +81,7 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder08_paymentLoggedOut" classname="com.ae.specs.ui.OrderTest" time="0.629">
+  <testcase name="tcOrder08_paymentLoggedOut" classname="com.ae.specs.ui.OrderTest" time="0.676">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -93,7 +93,7 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder04_continueAfterOrder" classname="com.ae.specs.ui.OrderTest" time="0.625">
+  <testcase name="tcOrder04_continueAfterOrder" classname="com.ae.specs.ui.OrderTest" time="0.703">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -106,7 +106,7 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder07_pastExpiry" classname="com.ae.specs.ui.OrderTest" time="0.601">
+  <testcase name="tcOrder07_pastExpiry" classname="com.ae.specs.ui.OrderTest" time="0.63">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -119,7 +119,7 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder02_loginOrderDelete" classname="com.ae.specs.ui.OrderTest" time="0.602">
+  <testcase name="tcOrder02_loginOrderDelete" classname="com.ae.specs.ui.OrderTest" time="0.642">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -131,17 +131,17 @@
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder03_registerDuringCheckout" classname="com.ae.specs.ui.OrderTest" time="30.586">
-    <error message="Error {&#10;  message=&apos;Timeout 30000ms exceeded.&#10;  name=&apos;TimeoutError&#10;  stack=&apos;TimeoutError: Timeout 30000ms exceeded.&#10;    at ProgressController.run (/tmp/playwright-java-8126342424720416994/package/lib/server/progress.js:75:26)&#10;    at Frame.click (/tmp/playwright-java-8126342424720416994/package/lib/server/frames.js:1022:23)&#10;    at FrameDispatcher.click (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/frameDispatcher.js:158:30)&#10;    at FrameDispatcher._handleCommand (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:94:40)&#10;    at DispatcherConnection.dispatch (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:361:39)&#10;}&#10;Call log:&#10;-   - waiting for locator(&quot;.features_items .product-image-wrapper&quot;).filter(new Locator.FilterOptions().setHas(locator(&quot;.productinfo p&quot;).getByText(&quot;Blue Top&quot;, new Locator.GetByTextOptions().setExact(true)))).locator(&quot;.productinfo&quot;).getByText(&quot;Add to cart&quot;)&#10;" type="com.microsoft.playwright.TimeoutError"><![CDATA[com.microsoft.playwright.TimeoutError: 
+  <testcase name="tcOrder03_registerDuringCheckout" classname="com.ae.specs.ui.OrderTest" time="30.666">
+    <error message="Error {&#10;  message=&apos;Timeout 30000ms exceeded.&#10;  name=&apos;TimeoutError&#10;  stack=&apos;TimeoutError: Timeout 30000ms exceeded.&#10;    at ProgressController.run (/tmp/playwright-java-14915373514698405942/package/lib/server/progress.js:75:26)&#10;    at Frame.click (/tmp/playwright-java-14915373514698405942/package/lib/server/frames.js:1022:23)&#10;    at FrameDispatcher.click (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/frameDispatcher.js:158:30)&#10;    at FrameDispatcher._handleCommand (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:94:40)&#10;    at DispatcherConnection.dispatch (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:361:39)&#10;}&#10;Call log:&#10;-   - waiting for locator(&quot;.features_items .product-image-wrapper&quot;).filter(new Locator.FilterOptions().setHas(locator(&quot;.productinfo p&quot;).getByText(&quot;Blue Top&quot;, new Locator.GetByTextOptions().setExact(true)))).locator(&quot;.productinfo&quot;).getByText(&quot;Add to cart&quot;)&#10;" type="com.microsoft.playwright.TimeoutError"><![CDATA[com.microsoft.playwright.TimeoutError: 
 Error {
   message='Timeout 30000ms exceeded.
   name='TimeoutError
   stack='TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (/tmp/playwright-java-8126342424720416994/package/lib/server/progress.js:75:26)
-    at Frame.click (/tmp/playwright-java-8126342424720416994/package/lib/server/frames.js:1022:23)
-    at FrameDispatcher.click (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/frameDispatcher.js:158:30)
-    at FrameDispatcher._handleCommand (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:94:40)
-    at DispatcherConnection.dispatch (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:361:39)
+    at ProgressController.run (/tmp/playwright-java-14915373514698405942/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-14915373514698405942/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:361:39)
 }
 Call log:
 -   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
@@ -182,11 +182,11 @@ Caused by: com.microsoft.playwright.TimeoutError: Error {
   message='Timeout 30000ms exceeded.
   name='TimeoutError
   stack='TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (/tmp/playwright-java-8126342424720416994/package/lib/server/progress.js:75:26)
-    at Frame.click (/tmp/playwright-java-8126342424720416994/package/lib/server/frames.js:1022:23)
-    at FrameDispatcher.click (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/frameDispatcher.js:158:30)
-    at FrameDispatcher._handleCommand (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:94:40)
-    at DispatcherConnection.dispatch (/tmp/playwright-java-8126342424720416994/package/lib/server/dispatchers/dispatcher.js:361:39)
+    at ProgressController.run (/tmp/playwright-java-14915373514698405942/package/lib/server/progress.js:75:26)
+    at Frame.click (/tmp/playwright-java-14915373514698405942/package/lib/server/frames.js:1022:23)
+    at FrameDispatcher.click (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/frameDispatcher.js:158:30)
+    at FrameDispatcher._handleCommand (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:94:40)
+    at DispatcherConnection.dispatch (/tmp/playwright-java-14915373514698405942/package/lib/server/dispatchers/dispatcher.js:361:39)
 }
 Call log:
 -   - waiting for locator(".features_items .product-image-wrapper").filter(new Locator.FilterOptions().setHas(locator(".productinfo p").getByText("Blue Top", new Locator.GetByTextOptions().setExact(true)))).locator(".productinfo").getByText("Add to cart")
@@ -197,7 +197,7 @@ Call log:
 	... 30 more
 ]]></error>
   </testcase>
-  <testcase name="tcOrder10_reloadAndBack" classname="com.ae.specs.ui.OrderTest" time="0.677">
+  <testcase name="tcOrder10_reloadAndBack" classname="com.ae.specs.ui.OrderTest" time="0.822">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -210,7 +210,7 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder06_nonNumericCard" classname="com.ae.specs.ui.OrderTest" time="0.621">
+  <testcase name="tcOrder06_nonNumericCard" classname="com.ae.specs.ui.OrderTest" time="0.65">
     <error message="Not a JSON Object: null" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: Not a JSON Object: null
 	at com.google.gson.JsonElement.getAsJsonObject(JsonElement.java:165)
 	at com.ae.fixtures.AccountApi.call(AccountApi.java:73)
@@ -223,7 +223,7 @@ Call log:
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ]]></error>
   </testcase>
-  <testcase name="tcOrder01_registerThenOrder" classname="com.ae.specs.ui.OrderTest" time="5.513">
+  <testcase name="tcOrder01_registerThenOrder" classname="com.ae.specs.ui.OrderTest" time="5.561">
     <failure message="Locator expected to be visible&#10;Call log:&#10;  - Locator.expect with timeout 5000ms&#10;  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;recommended items&quot;))" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
 Locator expected to be visible
 Call log:
