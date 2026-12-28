@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T10:07:52+00:00",
+  "generatedAt": "2026-12-28T11:04:45+00:00",
   "commit": "c0f2900e967e536d8d484490977ed7f870408511",
-  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/52088652413",
+  "runUrl": "https://github.com/YasserHawass/SubAgentWorkflowTesting/actions/runs/52276048275",
   "result": "red",
   "totals": {
     "passed": 0,
@@ -121,7 +121,7 @@
       "class": "SmokeSanityTest",
       "method": "sanity01_homeLoads",
       "status": "failed",
-      "timeSec": 5.381,
+      "timeSec": 5.364,
       "message": "Page title expected to be: Automation Exercise Received: One moment, please... Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"One moment, please...\"",
       "known": false,
       "bug": ""
@@ -131,7 +131,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount10_wrongHttpMethods",
       "status": "failed",
-      "timeSec": 0.098,
+      "timeSec": 0.099,
       "message": "[GET createAccount] expected: 405 but was: 200",
       "known": false,
       "bug": ""
@@ -141,7 +141,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount07_createWithMissingField",
       "status": "failed",
-      "timeSec": 0.059,
+      "timeSec": 0.093,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -151,7 +151,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount12_passwordChangeViaUpdate",
       "status": "failed",
-      "timeSec": 0.321,
+      "timeSec": 0.317,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -161,7 +161,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount05_deleteWithCorrectCredentials",
       "status": "failed",
-      "timeSec": 0.5,
+      "timeSec": 0.515,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -171,7 +171,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount09_getDetailUnknownAndMissingEmail",
       "status": "failed",
-      "timeSec": 0.056,
+      "timeSec": 0.054,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -181,7 +181,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount01_createAccountWithAllFields",
       "status": "failed",
-      "timeSec": 0.309,
+      "timeSec": 0.318,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -191,7 +191,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount02_getUserDetailReturnsSentFields",
       "status": "failed",
-      "timeSec": 0.498,
+      "timeSec": 0.501,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -201,7 +201,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount11_updateUnknownEmailAndWrongPassword",
       "status": "failed",
-      "timeSec": 0.507,
+      "timeSec": 0.517,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -211,7 +211,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount03_updateChangesNameCityAddress",
       "status": "failed",
-      "timeSec": 0.504,
+      "timeSec": 0.532,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -221,7 +221,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount04_lifecycle",
       "status": "failed",
-      "timeSec": 0.297,
+      "timeSec": 0.316,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -231,7 +231,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount08_deleteWithWrongPassword",
       "status": "failed",
-      "timeSec": 0.504,
+      "timeSec": 0.506,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -241,7 +241,7 @@
       "class": "AccountApiTest",
       "method": "tcApiAccount06_duplicateCreateRejected",
       "status": "failed",
-      "timeSec": 0.31,
+      "timeSec": 0.316,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -251,7 +251,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth11_deletedAccountCannotVerify",
       "status": "failed",
-      "timeSec": 0.512,
+      "timeSec": 0.521,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -261,7 +261,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth06_deleteNotSupported",
       "status": "failed",
-      "timeSec": 0.096,
+      "timeSec": 0.129,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -271,7 +271,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth05_missingEmailReturns400",
       "status": "failed",
-      "timeSec": 0.053,
+      "timeSec": 0.06,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -281,7 +281,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth09_emptyStringsReturnUserNotFound",
       "status": "failed",
-      "timeSec": 0.503,
+      "timeSec": 0.52,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -291,7 +291,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth07_getNotSupported",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.058,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -301,7 +301,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth10_upperCasedEmailReturnsUserNotFound",
       "status": "failed",
-      "timeSec": 0.521,
+      "timeSec": 0.503,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -311,7 +311,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth03_unregisteredEmailReturnsUserNotFound",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.058,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -321,7 +321,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth02_wrongPasswordReturnsUserNotFound",
       "status": "failed",
-      "timeSec": 0.489,
+      "timeSec": 0.506,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -331,7 +331,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth01_validCredentialsReturnUserExists",
       "status": "failed",
-      "timeSec": 0.489,
+      "timeSec": 0.527,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -341,7 +341,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth08_putNotSupported",
       "status": "failed",
-      "timeSec": 0.058,
+      "timeSec": 0.068,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -351,7 +351,7 @@
       "class": "AuthApiTest",
       "method": "tcApiAuth04_missingPasswordReturns400",
       "status": "failed",
-      "timeSec": 0.058,
+      "timeSec": 0.122,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -361,7 +361,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands03_productBrandsAreListed",
       "status": "failed",
-      "timeSec": 0.172,
+      "timeSec": 0.101,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -371,7 +371,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands04_putRejected",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.077,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -381,7 +381,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands06_noOrphanBrands",
       "status": "failed",
-      "timeSec": 0.062,
+      "timeSec": 0.058,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -391,7 +391,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands01_getReturnsBrandsArray",
       "status": "failed",
-      "timeSec": 0.055,
+      "timeSec": 0.053,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -401,7 +401,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands02_brandShapeAndUniqueIds",
       "status": "failed",
-      "timeSec": 0.055,
+      "timeSec": 0.054,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -411,7 +411,7 @@
       "class": "BrandsApiTest",
       "method": "tcApiBrands05_postAndDeleteRejected",
       "status": "failed",
-      "timeSec": 0.064,
+      "timeSec": 0.056,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -421,7 +421,7 @@
       "class": "ProductsApiTest",
       "method": "tcApiProducts02_everyProductHasShape",
       "status": "failed",
-      "timeSec": 0.102,
+      "timeSec": 0.121,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -431,7 +431,7 @@
       "class": "ProductsApiTest",
       "method": "tcApiProducts04_postRejected",
       "status": "failed",
-      "timeSec": 0.058,
+      "timeSec": 0.055,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -451,7 +451,7 @@
       "class": "ProductsApiTest",
       "method": "tcApiProducts05_putAndDeleteRejected",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.055,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -461,7 +461,7 @@
       "class": "ProductsApiTest",
       "method": "tcApiProducts01_getReturnsProductsArray",
       "status": "failed",
-      "timeSec": 0.061,
+      "timeSec": 0.053,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -481,7 +481,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch05_emptySearchTerm",
       "status": "failed",
-      "timeSec": 0.103,
+      "timeSec": 0.115,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -491,7 +491,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch07_jsonBodyIgnored",
       "status": "failed",
-      "timeSec": 0.057,
+      "timeSec": 0.086,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -501,7 +501,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch01_topMatchesNameOrCategory",
       "status": "failed",
-      "timeSec": 0.061,
+      "timeSec": 0.065,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -511,7 +511,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch03_resultsEqualCatalogueEntries",
       "status": "failed",
-      "timeSec": 0.052,
+      "timeSec": 0.058,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -521,7 +521,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch02_caseInsensitiveAndCategory",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.063,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -531,7 +531,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch04_noMatchAndSpecialCharacters",
       "status": "failed",
-      "timeSec": 0.054,
+      "timeSec": 0.061,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -541,7 +541,7 @@
       "class": "SearchApiTest",
       "method": "tcApiSearch06_wrongMethods",
       "status": "failed",
-      "timeSec": 0.052,
+      "timeSec": 0.055,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -551,7 +551,7 @@
       "class": "BrandsTest",
       "method": "tcBrands03_switchToDifferentBrand",
       "status": "failed",
-      "timeSec": 5.384,
+      "timeSec": 5.369,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Brands\").setExact(true))",
       "known": false,
       "bug": ""
@@ -561,7 +561,7 @@
       "class": "BrandsTest",
       "method": "tcBrands06b_brandUrlIsCaseSensitive",
       "status": "failed",
-      "timeSec": 5.342,
+      "timeSec": 5.441,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Brands\").setExact(true))",
       "known": false,
       "bug": ""
@@ -571,7 +571,7 @@
       "class": "BrandsTest",
       "method": "tcBrands05_sidebarCountMatchesListedAndApiCount",
       "status": "failed",
-      "timeSec": 0.29,
+      "timeSec": 0.243,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -581,7 +581,7 @@
       "class": "BrandsTest",
       "method": "tcBrands06a_unknownBrandShowsCleanPage",
       "status": "failed",
-      "timeSec": 5.339,
+      "timeSec": 5.374,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Products\"))",
       "known": false,
       "bug": ""
@@ -591,7 +591,7 @@
       "class": "BrandsTest",
       "method": "tcBrands08_everyApiBrandResolvesAndListsProducts",
       "status": "failed",
-      "timeSec": 0.243,
+      "timeSec": 0.157,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -601,7 +601,7 @@
       "class": "BrandsTest",
       "method": "tcBrands04_onlyChosenBrandProductsListed",
       "status": "failed",
-      "timeSec": 5.34,
+      "timeSec": 5.437,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Brands\").setExact(true))",
       "known": false,
       "bug": ""
@@ -621,8 +621,8 @@
       "class": "BrandsTest",
       "method": "tcBrands01_brandsSidebarOnProducts",
       "status": "failed",
-      "timeSec": 30.305,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.374,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -631,7 +631,7 @@
       "class": "BrandsTest",
       "method": "tcBrands07_addBrandProductToCart",
       "status": "failed",
-      "timeSec": 5.359,
+      "timeSec": 5.405,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Brands\").setExact(true))",
       "known": false,
       "bug": ""
@@ -641,7 +641,7 @@
       "class": "CartTest",
       "method": "tcCart07_emptyState",
       "status": "failed",
-      "timeSec": 5.451,
+      "timeSec": 5.462,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByText(\"Cart is empty!\")",
       "known": false,
       "bug": ""
@@ -651,7 +651,7 @@
       "class": "CartTest",
       "method": "tcCart09c_quantityNonNumeric",
       "status": "failed",
-      "timeSec": 5.378,
+      "timeSec": 5.375,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": true,
       "bug": "tests/reports/bugs/cart-2.md"
@@ -661,7 +661,7 @@
       "class": "CartTest",
       "method": "tcCart12_differentQuantities",
       "status": "failed",
-      "timeSec": 5.43,
+      "timeSec": 5.381,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -671,7 +671,7 @@
       "class": "CartTest",
       "method": "tcCart09d_quantity999",
       "status": "failed",
-      "timeSec": 5.448,
+      "timeSec": 5.386,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": false,
       "bug": ""
@@ -681,7 +681,7 @@
       "class": "CartTest",
       "method": "tcCart06_removeProducts",
       "status": "failed",
-      "timeSec": 5.365,
+      "timeSec": 5.38,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -691,7 +691,7 @@
       "class": "CartTest",
       "method": "tcCart11_stableAcrossNavigation",
       "status": "failed",
-      "timeSec": 5.417,
+      "timeSec": 5.449,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -701,7 +701,7 @@
       "class": "CartTest",
       "method": "tcCart04_quantityFourFromDetailPage",
       "status": "failed",
-      "timeSec": 5.415,
+      "timeSec": 5.348,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -711,7 +711,7 @@
       "class": "CartTest",
       "method": "tcCart10_guestCartSurvivesLogin",
       "status": "failed",
-      "timeSec": 0.694,
+      "timeSec": 0.651,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -721,8 +721,8 @@
       "class": "CartTest",
       "method": "tcCart08_recommendedItem",
       "status": "failed",
-      "timeSec": 30.229,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.22,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -731,7 +731,7 @@
       "class": "CartTest",
       "method": "tcCart09a_quantityZero",
       "status": "failed",
-      "timeSec": 5.356,
+      "timeSec": 5.339,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": false,
       "bug": ""
@@ -741,7 +741,7 @@
       "class": "CartTest",
       "method": "tcCart02_viewCartFromModal",
       "status": "failed",
-      "timeSec": 5.349,
+      "timeSec": 5.351,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -751,8 +751,8 @@
       "class": "CartTest",
       "method": "tcCart01_addTwoProducts",
       "status": "failed",
-      "timeSec": 30.223,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.302,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -761,7 +761,7 @@
       "class": "CartTest",
       "method": "tcCart09b_quantityNegative",
       "status": "failed",
-      "timeSec": 5.391,
+      "timeSec": 5.426,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": true,
       "bug": "tests/reports/bugs/cart-1.md"
@@ -771,7 +771,7 @@
       "class": "CartTest",
       "method": "tcCart05_sameProductTwice",
       "status": "failed",
-      "timeSec": 5.249,
+      "timeSec": 5.417,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -781,7 +781,7 @@
       "class": "CartTest",
       "method": "tcCart03_continueShopping",
       "status": "failed",
-      "timeSec": 5.349,
+      "timeSec": 5.381,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -791,7 +791,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories01_womenSubcategoryPageFromHome",
       "status": "failed",
-      "timeSec": 5.453,
+      "timeSec": 5.461,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Category\").setExact(true))",
       "known": false,
       "bug": ""
@@ -801,7 +801,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories08_everySubcategoryLinkResolves",
       "status": "failed",
-      "timeSec": 0.217,
+      "timeSec": 0.285,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -811,7 +811,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories04_categorySidebarOnProducts",
       "status": "failed",
-      "timeSec": 5.339,
+      "timeSec": 5.39,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Category\").setExact(true))",
       "known": false,
       "bug": ""
@@ -821,7 +821,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07b_malformedIdZero",
       "status": "failed",
-      "timeSec": 5.348,
+      "timeSec": 5.364,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Products\"))",
       "known": false,
       "bug": ""
@@ -831,8 +831,8 @@
       "class": "CategoriesTest",
       "method": "tcCategories05_accordionExpandsAndCollapses",
       "status": "failed",
-      "timeSec": 30.327,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.329,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -841,8 +841,8 @@
       "class": "CategoriesTest",
       "method": "tcCategories03_listedProductsBelongToCategory",
       "status": "failed",
-      "timeSec": 30.316,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.32,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -851,7 +851,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07a_malformedIdAbc",
       "status": "failed",
-      "timeSec": 5.437,
+      "timeSec": 5.445,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Products\"))",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
@@ -861,7 +861,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories07c_malformedIdMinusOne",
       "status": "failed",
-      "timeSec": 5.363,
+      "timeSec": 5.383,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Products\"))",
       "known": true,
       "bug": "tests/reports/bugs/categories-1.md"
@@ -871,7 +871,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories06_nonexistentCategoryId",
       "status": "failed",
-      "timeSec": 5.346,
+      "timeSec": 5.381,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Products\"))",
       "known": false,
       "bug": ""
@@ -881,7 +881,7 @@
       "class": "CategoriesTest",
       "method": "tcCategories02_switchFromWomenToMen",
       "status": "failed",
-      "timeSec": 5.35,
+      "timeSec": 5.366,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Category\").setExact(true))",
       "known": false,
       "bug": ""
@@ -891,7 +891,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout04_deliveryAddress",
       "status": "failed",
-      "timeSec": 0.933,
+      "timeSec": 0.862,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -901,7 +901,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout09_guestDirect",
       "status": "failed",
-      "timeSec": 5.351,
+      "timeSec": 5.489,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"Address Details\").setExact(true))",
       "known": false,
       "bug": ""
@@ -911,7 +911,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout02_promptLeadsToLoginCartKept",
       "status": "failed",
-      "timeSec": 0.639,
+      "timeSec": 0.739,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -921,7 +921,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout08_emptyCartLoggedIn",
       "status": "failed",
-      "timeSec": 0.737,
+      "timeSec": 0.655,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -931,7 +931,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout07_comment",
       "status": "failed",
-      "timeSec": 0.63,
+      "timeSec": 0.65,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -941,7 +941,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout05_billingAddress",
       "status": "failed",
-      "timeSec": 0.62,
+      "timeSec": 0.634,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -951,7 +951,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout10_reloadAndBack",
       "status": "failed",
-      "timeSec": 0.632,
+      "timeSec": 0.686,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -961,7 +961,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout01_guestPrompt",
       "status": "failed",
-      "timeSec": 5.347,
+      "timeSec": 5.379,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -971,7 +971,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout06_reviewRows",
       "status": "failed",
-      "timeSec": 0.701,
+      "timeSec": 0.719,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -981,7 +981,7 @@
       "class": "CheckoutTest",
       "method": "tcCheckout03_continueOnCart",
       "status": "failed",
-      "timeSec": 5.346,
+      "timeSec": 5.375,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -991,8 +991,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs03_dismissDoesNotSubmit",
       "status": "failed",
-      "timeSec": 30.264,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.28,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1001,8 +1001,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs06b_fileWithoutExtension",
       "status": "failed",
-      "timeSec": 30.233,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.316,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1011,8 +1011,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs04d_emptyMessage",
       "status": "failed",
-      "timeSec": 30.247,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.348,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1021,8 +1021,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs04b_emptyEmail",
       "status": "failed",
-      "timeSec": 30.315,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.229,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1031,8 +1031,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs06a_largeFile",
       "status": "failed",
-      "timeSec": 30.312,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.303,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1041,8 +1041,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs05_invalidEmail",
       "status": "failed",
-      "timeSec": 30.234,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.256,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1051,8 +1051,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs02_homeButtonReturnsHome",
       "status": "failed",
-      "timeSec": 30.23,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.234,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1061,7 +1061,7 @@
       "class": "ContactUsTest",
       "method": "tcContactUs01_submitShowsSuccess",
       "status": "failed",
-      "timeSec": 5.275,
+      "timeSec": 5.343,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Signup / Login\"))",
       "known": false,
       "bug": ""
@@ -1071,8 +1071,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs04c_emptySubject",
       "status": "failed",
-      "timeSec": 30.314,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.241,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1081,8 +1081,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs04e_noFile",
       "status": "failed",
-      "timeSec": 30.237,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.296,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1091,8 +1091,8 @@
       "class": "ContactUsTest",
       "method": "tcContactUs04a_emptyName",
       "status": "failed",
-      "timeSec": 30.224,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.314,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1101,7 +1101,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice06_otherUsersInvoice",
       "status": "failed",
-      "timeSec": 0.696,
+      "timeSec": 0.761,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1111,7 +1111,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice05_directFetchSameSession",
       "status": "failed",
-      "timeSec": 0.625,
+      "timeSec": 0.643,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1121,7 +1121,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice04_continueAfterDownload",
       "status": "failed",
-      "timeSec": 0.711,
+      "timeSec": 0.628,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1131,7 +1131,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice01_downloadIsTxt",
       "status": "failed",
-      "timeSec": 0.621,
+      "timeSec": 0.62,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1141,7 +1141,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice02_contentHasNameAndTotal",
       "status": "failed",
-      "timeSec": 0.634,
+      "timeSec": 0.652,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1151,7 +1151,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice08_forgedAmount",
       "status": "failed",
-      "timeSec": 0.614,
+      "timeSec": 0.643,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": true,
       "bug": "tests/reports/bugs/invoice-2.md"
@@ -1161,7 +1161,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice07_noSession",
       "status": "failed",
-      "timeSec": 0.658,
+      "timeSec": 0.618,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": true,
       "bug": "tests/reports/bugs/invoice-1.md"
@@ -1171,7 +1171,7 @@
       "class": "InvoiceTest",
       "method": "tcInvoice03_twiceIdentical",
       "status": "failed",
-      "timeSec": 0.607,
+      "timeSec": 0.633,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1181,7 +1181,7 @@
       "class": "LoginTest",
       "method": "tcLogin10_emailCaseAndSpaces",
       "status": "failed",
-      "timeSec": 0.751,
+      "timeSec": 0.738,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1191,7 +1191,7 @@
       "class": "LoginTest",
       "method": "tcLogin06_sessionPersists",
       "status": "failed",
-      "timeSec": 0.62,
+      "timeSec": 0.749,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1201,7 +1201,7 @@
       "class": "LoginTest",
       "method": "tcLogin08_recoverAfterFailure",
       "status": "failed",
-      "timeSec": 0.613,
+      "timeSec": 0.656,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1211,7 +1211,7 @@
       "class": "LoginTest",
       "method": "tcLogin11_loggedInOpensLogin",
       "status": "failed",
-      "timeSec": 0.601,
+      "timeSec": 0.634,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1221,7 +1221,7 @@
       "class": "LoginTest",
       "method": "tcLogin07_cartKeptAfterLogin",
       "status": "failed",
-      "timeSec": 0.6,
+      "timeSec": 0.631,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1231,7 +1231,7 @@
       "class": "LoginTest",
       "method": "tcLogin03_wrongPasswordRejected",
       "status": "failed",
-      "timeSec": 0.597,
+      "timeSec": 0.631,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1241,8 +1241,8 @@
       "class": "LoginTest",
       "method": "tcLogin02_unregisteredEmail",
       "status": "failed",
-      "timeSec": 30.225,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.256,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1251,8 +1251,8 @@
       "class": "LoginTest",
       "method": "tcLogin04_validationBlocksSubmit",
       "status": "failed",
-      "timeSec": 30.225,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.316,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1261,7 +1261,7 @@
       "class": "LoginTest",
       "method": "tcLogin09_deletedAccount",
       "status": "failed",
-      "timeSec": 0.71,
+      "timeSec": 0.712,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1271,8 +1271,8 @@
       "class": "LoginTest",
       "method": "tcLogin05_hostileInput",
       "status": "failed",
-      "timeSec": 30.232,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.226,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1281,7 +1281,7 @@
       "class": "LoginTest",
       "method": "tcLogin12_apiAgreesWithUi",
       "status": "failed",
-      "timeSec": 0.691,
+      "timeSec": 0.62,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1291,7 +1291,7 @@
       "class": "LoginTest",
       "method": "tcLogin01_validCredentials",
       "status": "failed",
-      "timeSec": 0.613,
+      "timeSec": 0.619,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1301,7 +1301,7 @@
       "class": "LogoutTest",
       "method": "tcLogout07_logoutFromProducts",
       "status": "failed",
-      "timeSec": 0.678,
+      "timeSec": 0.667,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1311,7 +1311,7 @@
       "class": "LogoutTest",
       "method": "tcLogout08_logoutWhileLoggedOut",
       "status": "failed",
-      "timeSec": 5.383,
+      "timeSec": 5.384,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Signup / Login\"))",
       "known": true,
       "bug": "tests/reports/bugs/logout-1.md"
@@ -1321,7 +1321,7 @@
       "class": "LogoutTest",
       "method": "tcLogout01_logoutFromHome",
       "status": "failed",
-      "timeSec": 0.62,
+      "timeSec": 0.722,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1331,7 +1331,7 @@
       "class": "LogoutTest",
       "method": "tcLogout03_checkoutAfterLogout",
       "status": "failed",
-      "timeSec": 0.614,
+      "timeSec": 0.651,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1341,7 +1341,7 @@
       "class": "LogoutTest",
       "method": "tcLogout05_cartAfterLogout",
       "status": "failed",
-      "timeSec": 0.691,
+      "timeSec": 0.635,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1351,7 +1351,7 @@
       "class": "LogoutTest",
       "method": "tcLogout04_backAfterLogout",
       "status": "failed",
-      "timeSec": 0.623,
+      "timeSec": 0.639,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1361,7 +1361,7 @@
       "class": "LogoutTest",
       "method": "tcLogout06_loginAgain",
       "status": "failed",
-      "timeSec": 0.624,
+      "timeSec": 0.628,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1371,7 +1371,7 @@
       "class": "LogoutTest",
       "method": "tcLogout02_headerLoggedOut",
       "status": "failed",
-      "timeSec": 0.635,
+      "timeSec": 0.645,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1381,7 +1381,7 @@
       "class": "OrderTest",
       "method": "tcOrder05_emptyFields",
       "status": "failed",
-      "timeSec": 0.736,
+      "timeSec": 0.755,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1391,7 +1391,7 @@
       "class": "OrderTest",
       "method": "tcOrder09_paymentEmptyCart",
       "status": "failed",
-      "timeSec": 0.61,
+      "timeSec": 0.637,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": true,
       "bug": "tests/reports/bugs/order-3.md"
@@ -1401,7 +1401,7 @@
       "class": "OrderTest",
       "method": "tcOrder08_paymentLoggedOut",
       "status": "failed",
-      "timeSec": 0.631,
+      "timeSec": 0.619,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1411,7 +1411,7 @@
       "class": "OrderTest",
       "method": "tcOrder04_continueAfterOrder",
       "status": "failed",
-      "timeSec": 0.6,
+      "timeSec": 0.626,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1421,7 +1421,7 @@
       "class": "OrderTest",
       "method": "tcOrder07_pastExpiry",
       "status": "failed",
-      "timeSec": 0.638,
+      "timeSec": 0.623,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": true,
       "bug": "tests/reports/bugs/order-2.md"
@@ -1431,7 +1431,7 @@
       "class": "OrderTest",
       "method": "tcOrder02_loginOrderDelete",
       "status": "failed",
-      "timeSec": 0.623,
+      "timeSec": 1.254,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1441,8 +1441,8 @@
       "class": "OrderTest",
       "method": "tcOrder03_registerDuringCheckout",
       "status": "failed",
-      "timeSec": 30.698,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 33.708,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1451,7 +1451,7 @@
       "class": "OrderTest",
       "method": "tcOrder10_reloadAndBack",
       "status": "failed",
-      "timeSec": 0.62,
+      "timeSec": 0.714,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1461,7 +1461,7 @@
       "class": "OrderTest",
       "method": "tcOrder06_nonNumericCard",
       "status": "failed",
-      "timeSec": 0.607,
+      "timeSec": 0.644,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": true,
       "bug": "tests/reports/bugs/order-1.md"
@@ -1471,7 +1471,7 @@
       "class": "OrderTest",
       "method": "tcOrder01_registerThenOrder",
       "status": "failed",
-      "timeSec": 5.598,
+      "timeSec": 5.696,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(\"recommended items\"))",
       "known": false,
       "bug": ""
@@ -1481,7 +1481,7 @@
       "class": "ProductsTest",
       "method": "tcProducts10_zeroId",
       "status": "failed",
-      "timeSec": 5.389,
+      "timeSec": 5.382,
       "message": "Locator expected to be empty Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": false,
       "bug": ""
@@ -1491,7 +1491,7 @@
       "class": "ProductsTest",
       "method": "tcProducts01_openFromHeader",
       "status": "failed",
-      "timeSec": 5.374,
+      "timeSec": 5.344,
       "message": "Page title expected to be: Automation Exercise Received: One moment, please... Call log: - Locator.expect with timeout 5000ms - waiting for locator(\":root\") 9 \u00d7 locator resolved to <html lang=\"en\">\u2026</html> - unexpected value \"One moment, please...\"",
       "known": false,
       "bug": ""
@@ -1501,7 +1501,7 @@
       "class": "ProductsTest",
       "method": "tcProducts09_nonexistentId",
       "status": "failed",
-      "timeSec": 5.346,
+      "timeSec": 5.395,
       "message": "Locator expected to be empty Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".product-information\").getByRole(AriaRole.HEADING)",
       "known": false,
       "bug": ""
@@ -1511,8 +1511,8 @@
       "class": "ProductsTest",
       "method": "tcProducts02_viewFirstProduct",
       "status": "failed",
-      "timeSec": 30.291,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.225,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1521,8 +1521,8 @@
       "class": "ProductsTest",
       "method": "tcProducts05_detailMatchesCard",
       "status": "failed",
-      "timeSec": 30.299,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame._callOnElementOnceMatches (/tmp/playwright-java-17377404414556650995/packag",
+      "timeSec": 30.228,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame._callOnElementOnceMatches (/tmp/playwright-java-1817192813375482774/package/",
       "known": false,
       "bug": ""
     },
@@ -1531,7 +1531,7 @@
       "class": "ProductsTest",
       "method": "tcProducts07_quantityInput",
       "status": "failed",
-      "timeSec": 0.27,
+      "timeSec": 0.221,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1541,7 +1541,7 @@
       "class": "ProductsTest",
       "method": "tcProducts08_everyIdOpens",
       "status": "failed",
-      "timeSec": 0.146,
+      "timeSec": 0.149,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1551,7 +1551,7 @@
       "class": "ProductsTest",
       "method": "tcProducts10_nonNumericId",
       "status": "failed",
-      "timeSec": 0.251,
+      "timeSec": 0.236,
       "message": "expected: 404 but was: 200",
       "known": true,
       "bug": "tests/reports/bugs/products-1.md"
@@ -1561,7 +1561,7 @@
       "class": "ProductsTest",
       "method": "tcProducts06_detailLabels",
       "status": "failed",
-      "timeSec": 0.164,
+      "timeSec": 0.163,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1571,7 +1571,7 @@
       "class": "ProductsTest",
       "method": "tcProducts03_gridMatchesApi",
       "status": "failed",
-      "timeSec": 0.169,
+      "timeSec": 0.166,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1581,7 +1581,7 @@
       "class": "ProductsTest",
       "method": "tcProducts04_cardContents",
       "status": "failed",
-      "timeSec": 5.37,
+      "timeSec": 5.336,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for locator(\".features_items .product-image-wrapper\").first().locator(\".productinfo\").locator(\"p\")",
       "known": false,
       "bug": ""
@@ -1591,7 +1591,7 @@
       "class": "RegisterTest",
       "method": "tcRegister04_upperCasedExistingEmail",
       "status": "failed",
-      "timeSec": 0.725,
+      "timeSec": 0.74,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1601,8 +1601,8 @@
       "class": "RegisterTest",
       "method": "tcRegister12_uiSignupDetailsStored",
       "status": "failed",
-      "timeSec": 30.48,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.593,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1611,8 +1611,8 @@
       "class": "RegisterTest",
       "method": "tcRegister07_specialNames",
       "status": "failed",
-      "timeSec": 30.571,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.518,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1621,8 +1621,8 @@
       "class": "RegisterTest",
       "method": "tcRegister10_cartKeptAfterRegistering",
       "status": "failed",
-      "timeSec": 30.491,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame._callOnElementOnceMatches (/tmp/playwright-java-17377404414556650995/packag",
+      "timeSec": 30.663,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame._callOnElementOnceMatches (/tmp/playwright-java-1817192813375482774/package/",
       "known": false,
       "bug": ""
     },
@@ -1631,8 +1631,8 @@
       "class": "RegisterTest",
       "method": "tcRegister11_backAfterAccountCreated",
       "status": "failed",
-      "timeSec": 30.547,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.61,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1641,8 +1641,8 @@
       "class": "RegisterTest",
       "method": "tcRegister06_requiredFieldsOnSignup",
       "status": "failed",
-      "timeSec": 30.479,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.569,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1651,8 +1651,8 @@
       "class": "RegisterTest",
       "method": "tcRegister05_signupFormBlocksInvalidInput",
       "status": "failed",
-      "timeSec": 30.232,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.229,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1661,7 +1661,7 @@
       "class": "RegisterTest",
       "method": "tcRegister03_existingEmailShowsError",
       "status": "failed",
-      "timeSec": 0.719,
+      "timeSec": 0.693,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1671,8 +1671,8 @@
       "class": "RegisterTest",
       "method": "tcRegister08_prefillAndDobBoundaries",
       "status": "failed",
-      "timeSec": 30.592,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.578,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1681,7 +1681,7 @@
       "class": "RegisterTest",
       "method": "tcRegister02_deleteAccountThenLoginFails",
       "status": "failed",
-      "timeSec": 0.606,
+      "timeSec": 0.635,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1691,8 +1691,8 @@
       "class": "RegisterTest",
       "method": "tcRegister09_sessionPersists",
       "status": "failed",
-      "timeSec": 30.476,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.j",
+      "timeSec": 30.578,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.fill (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js:",
       "known": false,
       "bug": ""
     },
@@ -1701,7 +1701,7 @@
       "class": "RegisterTest",
       "method": "tcRegister01_fullRegistrationFlow",
       "status": "failed",
-      "timeSec": 5.599,
+      "timeSec": 5.621,
       "message": "Locator expected to be visible Call log: - Locator.expect with timeout 5000ms - waiting for getByRole(AriaRole.BANNER).getByRole(AriaRole.LINK, new Locator.GetByRoleOptions().setName(\"Signup / Login\"))",
       "known": false,
       "bug": ""
@@ -1711,8 +1711,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews05_markupNotRendered",
       "status": "failed",
-      "timeSec": 30.279,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.275,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1721,8 +1721,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews03a_nameEmpty",
       "status": "failed",
-      "timeSec": 30.261,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.305,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1731,8 +1731,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews03c_reviewEmpty",
       "status": "failed",
-      "timeSec": 30.313,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.248,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1741,8 +1741,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews06_notDisplayedAfterReload",
       "status": "failed",
-      "timeSec": 30.231,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.233,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1751,8 +1751,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews04c_emailSpace",
       "status": "failed",
-      "timeSec": 30.312,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.227,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1761,8 +1761,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews03b_emailEmpty",
       "status": "failed",
-      "timeSec": 30.229,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.301,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1771,8 +1771,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews03d_allEmpty",
       "status": "failed",
-      "timeSec": 30.238,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.315,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1781,8 +1781,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews04b_emailAt",
       "status": "failed",
-      "timeSec": 30.31,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.229,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1791,8 +1791,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews02_guestSubmits",
       "status": "failed",
-      "timeSec": 30.228,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.313,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1801,8 +1801,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews01_formVisible",
       "status": "failed",
-      "timeSec": 30.299,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.237,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1811,7 +1811,7 @@
       "class": "ReviewsTest",
       "method": "tcReviews07_loggedIn",
       "status": "failed",
-      "timeSec": 0.683,
+      "timeSec": 0.758,
       "message": "com.google.gson.stream.MalformedJsonException: Use JsonReader.setStrictness(Strictness.LENIENT) to accept malformed JSON at line 1 column 12 path $ See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json",
       "known": false,
       "bug": ""
@@ -1821,8 +1821,8 @@
       "class": "ReviewsTest",
       "method": "tcReviews04a_emailAbc",
       "status": "failed",
-      "timeSec": 30.218,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.244,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1831,8 +1831,8 @@
       "class": "ScrollTest",
       "method": "tcScroll04_arrowHidesAfterUse",
       "status": "failed",
-      "timeSec": 30.338,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.276,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -1841,7 +1841,7 @@
       "class": "ScrollTest",
       "method": "tcScroll01_withArrow",
       "status": "failed",
-      "timeSec": 5.415,
+      "timeSec": 5.349,
       "message": "Locator expected to be in viewport Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#slider-carousel .item.active\").getByRole(AriaRole.HEADING, new Locator.GetByRoleOptions().setName(\"Full-Fledged practice website for Automation Engineers\"))",
       "known": false,
       "bug": ""
@@ -1851,8 +1851,8 @@
       "class": "ScrollTest",
       "method": "tcScroll06_arrowOnProducts",
       "status": "failed",
-      "timeSec": 30.294,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.259,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -1861,7 +1861,7 @@
       "class": "ScrollTest",
       "method": "tcScroll05_carouselSlides",
       "status": "failed",
-      "timeSec": 5.456,
+      "timeSec": 5.572,
       "message": "Locator expected to be in viewport Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#slider-carousel .item.active\").getByRole(AriaRole.HEADING, new Locator.GetByRoleOptions().setName(\"Full-Fledged practice website for Automation Engineers\"))",
       "known": false,
       "bug": ""
@@ -1871,7 +1871,7 @@
       "class": "ScrollTest",
       "method": "tcScroll02_withoutArrow",
       "status": "failed",
-      "timeSec": 5.432,
+      "timeSec": 5.365,
       "message": "Locator expected to be in viewport Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#slider-carousel .item.active\").getByRole(AriaRole.HEADING, new Locator.GetByRoleOptions().setName(\"Full-Fledged practice website for Automation Engineers\"))",
       "known": false,
       "bug": ""
@@ -1881,7 +1881,7 @@
       "class": "ScrollTest",
       "method": "tcScroll03_arrowAppearsAfterScroll",
       "status": "failed",
-      "timeSec": 5.417,
+      "timeSec": 5.248,
       "message": "Locator expected to have count: 1 Received: 0 Call log: - Locator.expect with timeout 5000ms - waiting for locator(\"#scrollUp\") 9 \u00d7 locator resolved to 0 elements - unexpected value \"0\"",
       "known": false,
       "bug": ""
@@ -1891,8 +1891,8 @@
       "class": "SearchTest",
       "method": "tcSearch10_apiMissingParam",
       "status": "failed",
-      "timeSec": 30.263,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.278,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1901,8 +1901,8 @@
       "class": "SearchTest",
       "method": "tcSearch09_apiMatchesUi",
       "status": "failed",
-      "timeSec": 30.228,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.227,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1911,8 +1911,8 @@
       "class": "SearchTest",
       "method": "tcSearch02_resultsRelateToDress",
       "status": "failed",
-      "timeSec": 30.294,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.244,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1921,8 +1921,8 @@
       "class": "SearchTest",
       "method": "tcSearch08_reloadKeepsResults",
       "status": "failed",
-      "timeSec": 30.297,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.235,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1931,8 +1931,8 @@
       "class": "SearchTest",
       "method": "tcSearch06_emptySearch",
       "status": "failed",
-      "timeSec": 30.228,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.244,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1942,7 +1942,7 @@
       "method": "tcSearch05_noMatches",
       "status": "failed",
       "timeSec": 30.233,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1951,8 +1951,8 @@
       "class": "SearchTest",
       "method": "tcSearch01_searchTshirt",
       "status": "failed",
-      "timeSec": 30.311,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.316,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1961,8 +1961,8 @@
       "class": "SearchTest",
       "method": "tcSearch07_ampersand",
       "status": "failed",
-      "timeSec": 30.292,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.244,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": true,
       "bug": "tests/reports/bugs/search-1.md"
     },
@@ -1971,8 +1971,8 @@
       "class": "SearchTest",
       "method": "tcSearch07_specialCharacters",
       "status": "failed",
-      "timeSec": 30.295,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.266,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1981,8 +1981,8 @@
       "class": "SearchTest",
       "method": "tcSearch03_caseInsensitive",
       "status": "failed",
-      "timeSec": 30.218,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.223,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -1991,8 +1991,8 @@
       "class": "SearchTest",
       "method": "tcSearch04_partialTermSuperset",
       "status": "failed",
-      "timeSec": 30.23,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.238,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -2001,8 +2001,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription01_homeFooter",
       "status": "failed",
-      "timeSec": 30.265,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.263,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -2011,8 +2011,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription02_cartFooter",
       "status": "failed",
-      "timeSec": 30.294,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-17377404414556650995/package/lib/server/frames.",
+      "timeSec": 30.227,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.click (/tmp/playwright-java-1817192813375482774/package/lib/server/frames.js",
       "known": false,
       "bug": ""
     },
@@ -2021,8 +2021,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription05_twice",
       "status": "failed",
-      "timeSec": 30.296,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.229,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -2031,8 +2031,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription06_placementAndInput",
       "status": "failed",
-      "timeSec": 30.311,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.312,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -2041,8 +2041,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription04_invalidEmail",
       "status": "failed",
-      "timeSec": 30.313,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.231,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     },
@@ -2051,8 +2051,8 @@
       "class": "SubscriptionTest",
       "method": "tcSubscription03_emptyEmail",
       "status": "failed",
-      "timeSec": 30.216,
-      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-17377404414556650995/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-17377404414556650995/package/lib/serv",
+      "timeSec": 30.307,
+      "message": "Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (/tmp/playwright-java-1817192813375482774/package/lib/server/progress.js:75:26) at Frame.waitForSelector (/tmp/playwright-java-1817192813375482774/package/lib/server",
       "known": false,
       "bug": ""
     }
